@@ -107,8 +107,8 @@ export function DomainList() {
     )
   }
 
-  const renderDelta = (value: number | null) => {
-    if (value === null) return '-'
+  const renderDelta = (value: number | null | undefined) => {
+    if (value === null || value === undefined) return '-'
     if (value === 0) return <span className="text-gray-500">0</span>
     const color = value > 0 ? 'text-green-600' : 'text-red-600'
     const sign = value > 0 ? '+' : ''
@@ -318,7 +318,7 @@ export function DomainList() {
                   <td className="px-4 py-3">
                     <div>
                       <span className="font-medium">{domain.last_metric?.dr ?? '-'}</span>
-                      {domain.last_metric?.dr_delta !== null && (
+                      {domain.last_metric?.dr_delta != null && domain.last_metric?.dr_delta !== 0 && (
                         <div className="text-xs">{renderDelta(domain.last_metric.dr_delta)}</div>
                       )}
                     </div>
@@ -327,7 +327,7 @@ export function DomainList() {
                   <td className="px-4 py-3">
                     <div>
                       <span className="font-medium">{domain.last_metric?.traffic ?? '-'}</span>
-                      {domain.last_metric?.traffic_delta !== null && (
+                      {domain.last_metric?.traffic_delta != null && domain.last_metric?.traffic_delta !== 0 && (
                         <div className="text-xs">{renderDelta(domain.last_metric.traffic_delta)}</div>
                       )}
                     </div>

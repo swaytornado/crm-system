@@ -16,10 +16,7 @@ export function useDomains(filters: DomainFilters = {}) {
   return useQuery({
     queryKey: domainKeys.list(filters),
     queryFn: async () => {
-      const { data } = await apiClient.get<DomainsResponse>('/domains', {
-        params: filters,
-      })
-      return data
+      return await apiClient.get<DomainsResponse>('/domains', { params: filters })
     },
     staleTime: 60_000, // 1 minute
   })
