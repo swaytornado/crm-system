@@ -21,7 +21,7 @@ export function DomainList() {
   const { data: stats } = useDomainStats()
   const createDomain = useCreateDomain()
   const deleteDomain = useDeleteDomain()
-  const collectMetrics = useCollectDomainMetrics
+  const collectMetrics = useCollectDomainMetrics()
   const collectAll = useCollectAllDomains()
   const importDomains = useImportDomains()
   const clearDomains = useClearDomains()
@@ -56,7 +56,7 @@ export function DomainList() {
   }
 
   const handleCollect = (id: number) => {
-    collectMetrics(id).mutate(undefined, {
+    collectMetrics.mutate(id, {
       onSuccess: () => alert('Сбор метрик запущен'),
     })
   }
@@ -107,12 +107,23 @@ export function DomainList() {
     )
   }
 
-  const renderDelta = (value: number | null | undefined) => {
+  const renderDelta = (value: number | null | undefined, field?: string) => {
     if (value === null || value === undefined) return '-'
     if (value === 0) return <span className="text-gray-500">0</span>
     const color = value > 0 ? 'text-green-600' : 'text-red-600'
     const sign = value > 0 ? '+' : ''
     return <span className={color}>{sign}{value}</span>
+  }
+
+  const renderMetricWithDelta = (value: number | null | undefined, delta: number | null | undefined) => {
+    return (
+      <div>
+        <span className="font-medium">{value ?? '-'}</span>
+        {delta != null && delta !== 0 && (
+          <div className="text-xs">{renderDelta(delta)}</div>
+        )}
+      </div>
+    )
   }
 
   return (
@@ -289,81 +300,107 @@ export function DomainList() {
         </Card>
       ) : data?.data && data.data.length > 0 ? (
         <Card className="overflow-hidden">
-          <table className="w-full">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">Домен</th>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">Статус</th>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">DR</th>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">UR</th>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">Трафик</th>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">Ссылки</th>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">Домены</th>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">Истекает</th>
-                <th className="px-4 py-3 text-left text-sm font-medium text-gray-700">Действия</th>
-              </tr>
-            </thead>
-            <tbody>
-              {data.data.map((domain) => (
-                <tr key={domain.id} className="border-t hover:bg-gray-50">
-                  <td className="px-4 py-3">
-                    <div>
-                      <div className="font-medium">{domain.name}</div>
-                      {domain.ahrefs_last_error && (
-                        <div className="text-xs text-red-600">{domain.ahrefs_last_error}</div>
-                      )}
-                    </div>
-                  </td>
-                  <td className="px-4 py-3">{renderStatusBadge(domain.status)}</td>
-                  <td className="px-4 py-3">
-                    <div>
-                      <span className="font-medium">{domain.last_metric?.dr ?? '-'}</span>
-                      {domain.last_metric?.dr_delta != null && domain.last_metric?.dr_delta !== 0 && (
-                        <div className="text-xs">{renderDelta(domain.last_metric.dr_delta)}</div>
-                      )}
-                    </div>
-                  </td>
-                  <td className="px-4 py-3">{domain.last_metric?.ur ?? '-'}</td>
-                  <td className="px-4 py-3">
-                    <div>
-                      <span className="font-medium">{domain.last_metric?.traffic ?? '-'}</span>
-                      {domain.last_metric?.traffic_delta != null && domain.last_metric?.traffic_delta !== 0 && (
-                        <div className="text-xs">{renderDelta(domain.last_metric.traffic_delta)}</div>
-                      )}
-                    </div>
-                  </td>
-                  <td className="px-4 py-3">{domain.last_metric?.backlinks_count ?? '-'}</td>
-                  <td className="px-4 py-3">{domain.last_metric?.referring_domains ?? '-'}</td>
-                  <td className="px-4 py-3">
-                    {domain.expires_at ? (
-                      <span className={domain.is_expiring_soon ? 'text-red-600 font-medium' : ''}>
-                        {domain.days_until_expiry} дн.
-                      </span>
-                    ) : '-'}
-                  </td>
-                  <td className="px-4 py-3">
-                    <div className="flex gap-2">
-                      <Button
-                        size="sm"
-                        variant="outline"
-                        onClick={() => handleCollect(domain.id)}
-                        disabled={!domain.monitor_enabled}
-                      >
-                        {domain.monitor_enabled ? '📊' : '⏸'}
-                      </Button>
-                      <Button
-                        size="sm"
-                        variant="destructive"
-                        onClick={() => handleDelete(domain.id)}
-                      >
-                        Удалить
-                      </Button>
-                    </div>
-                  </td>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[900px]">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Домен</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Статус</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">DR</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">UR</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Трафик</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Ключи</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Покази</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Traffic Value</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Беклінки</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Реф. домени</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">DoFollow</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">NoFollow</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Good</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Toxic</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Ahrefs Rank</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Истекает</th>
+                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Действия</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {data.data.map((domain) => {
+                  const metric = domain.last_metric
+                  return (
+                  <tr key={domain.id} className="border-t hover:bg-gray-50">
+                    <td className="px-2 py-3">
+                      <div>
+                        <div className="font-medium">{domain.name}</div>
+                        {domain.ahrefs_last_error && (
+                          <div className="text-xs text-red-600">{domain.ahrefs_last_error}</div>
+                        )}
+                      </div>
+                    </td>
+                    <td className="px-2 py-3">{renderStatusBadge(domain.status)}</td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.dr, metric?.dr_delta)}
+                    </td>
+                    <td className="px-2 py-3">{metric?.ur ?? '-'}</td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.traffic, metric?.traffic_delta)}
+                    </td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.organic_keywords, metric?.organic_keywords_delta)}
+                    </td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.impressions, metric?.impressions_delta)}
+                    </td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.traffic_value, metric?.traffic_value_delta)}
+                    </td>
+                    <td className="px-2 py-3">{metric?.backlinks_count ?? '-'}</td>
+                    <td className="px-2 py-3">{metric?.referring_domains ?? '-'}</td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.do_follow_links, metric?.do_follow_links_delta)}
+                    </td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.no_follow_links, metric?.no_follow_links_delta)}
+                    </td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.good_links, metric?.good_links_delta)}
+                    </td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.toxic_links, metric?.toxic_links_delta)}
+                    </td>
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.ahrefs_rank, metric?.ahrefs_rank_delta)}
+                    </td>
+                    <td className="px-2 py-3">
+                      {domain.expires_at ? (
+                        <span className={domain.is_expiring_soon ? 'text-red-600 font-medium' : ''}>
+                          {domain.days_until_expiry} дн.
+                        </span>
+                      ) : '-'}
+                    </td>
+                    <td className="px-2 py-3">
+                      <div className="flex gap-2">
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          onClick={() => handleCollect(domain.id)}
+                          disabled={!domain.monitor_enabled}
+                        >
+                          {domain.monitor_enabled ? '📊' : '⏸'}
+                        </Button>
+                        <Button
+                          size="sm"
+                          variant="destructive"
+                          onClick={() => handleDelete(domain.id)}
+                        >
+                          Удалить
+                        </Button>
+                      </div>
+                    </td>
+                  </tr>
+                )})}
+              </tbody>
+            </table>
+          </div>
         </Card>
       ) : (
         <Card className="p-8 text-center">

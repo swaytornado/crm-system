@@ -30,9 +30,26 @@ class DomainMetric extends Model
         'pages_in_top',
         'metric_date',
         'source',
+        // deltas
         'dr_delta',
+        'ur_delta',
         'traffic_delta',
         'backlinks_delta',
+        'organic_keywords_delta',
+        'do_follow_links_delta',
+        'no_follow_links_delta',
+        'toxic_links_delta',
+        'good_links_delta',
+        'traffic_value_delta',
+        'referring_domains_delta',
+        'total_pages_delta',
+        'indexed_pages_delta',
+        'pages_in_top_delta',
+        'articles_count_delta',
+        'impressions',
+        'impressions_delta',
+        'ahrefs_rank',
+        'ahrefs_rank_delta',
     ];
 
     protected $casts = [
@@ -101,17 +118,19 @@ class DomainMetric extends Model
             return;
         }
 
-        $this->dr_delta = $this->dr !== null && $previous->dr !== null
-            ? $this->dr - $previous->dr
-            : null;
+        // List of numeric fields to calculate deltas for
+        $fields = [
+            'dr', 'ur', 'backlinks_count', 'referring_domains', 'traffic', 'traffic_value',
+            'organic_keywords', 'do_follow_links', 'no_follow_links', 'toxic_links', 'good_links',
+            'total_pages', 'indexed_pages', 'pages_in_top', 'articles_count', 'impressions', 'ahrefs_rank'
+        ];
 
-        $this->traffic_delta = $this->traffic !== null && $previous->traffic !== null
-            ? $this->traffic - $previous->traffic
-            : null;
-
-        $this->backlinks_delta = $this->backlinks_count !== null && $previous->backlinks_count !== null
-            ? $this->backlinks_count - $previous->backlinks_count
-            : null;
+        foreach ($fields as $field) {
+            $deltaField = $field . '_delta';
+            $this->$deltaField = ($this->$field !== null && $previous->$field !== null)
+                ? $this->$field - $previous->$field
+                : null;
+        }
     }
 
     public function calculateIndexedPercent(): void

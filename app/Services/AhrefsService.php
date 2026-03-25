@@ -30,34 +30,40 @@ class AhrefsService
     {
         $target = $this->formatTarget($domain);
 
-        // Get domain rating (DR) and Ahrefs rank
-        $drResponse = $this->request('/site-explorer/domain-rating', [
-            'target' => $target,
-            'date' => '2025-10-09', // As per user request: Ahrefs traffic as of 9.10.2025
-        ]);
-
-        // Get traffic and keyword metrics
-        $metricsResponse = $this->request('/site-explorer/metrics', [
+        // Get comprehensive metrics using a single request with select
+        $response = $this->request('/site-explorer/metrics', [
             'target' => $target,
             'mode' => 'subdomains',
-            'date' => '2025-10-09', // As per user request: Ahrefs traffic as of 9.10.2025
+            'date' => today()->toDateString(),
+            'select' => [
+                'domain_rating',
+                'url_rating',
+                'backlinks',
+                'referring_domains',
+                'traffic',
+                'traffic_value',
+                'organic_keywords',
+                'organic_keywords_1_3',
+                'organic_keywords_1_10',
+                'impressions',
+                'ahrefs_rank',
+            ],
         ]);
 
-        $drData = $drResponse['domain_rating'] ?? [];
-        $metricsData = $metricsResponse['metrics'] ?? [];
+        $metrics = $response['metrics'] ?? [];
 
         return [
-            'dr' => $drData['domain_rating'] ?? null,
-            'ur' => null, // URL rating not available in these endpoints
-            'backlinks_count' => null, // Not available in these endpoints
-            'referring_domains' => null, // Not available in these endpoints
-            'traffic' => $metricsData['org_traffic'] ?? null, // Organic traffic
-            'traffic_value' => null, // Not available in these endpoints
-            'organic_keywords' => $metricsData['org_keywords'] ?? null, // Organic keywords
-            'organic_keywords_top3' => $metricsData['org_keywords_1_3'] ?? null, // Organic keywords in top 3
-            'organic_keywords_top10' => null, // Not available in these endpoints
-            'ahrefs_rank' => $drData['ahrefs_rank'] ?? null, // Ahrefs rank
-            'referring_ips' => null, // Not available in these endpoints
+            'dr' => $metrics['domain_rating'] ?? null,
+            'ur' => $metrics['url_rating'] ?? null,
+            'backlinks_count' => $metrics['backlinks'] ?? null,
+            'referring_domains' => $metrics['referring_domains'] ?? null,
+            'traffic' => $metrics['traffic'] ?? null,
+            'traffic_value' => $metrics['traffic_value'] ?? null,
+            'organic_keywords' => $metrics['organic_keywords'] ?? null,
+            'organic_keywords_top3' => $metrics['organic_keywords_1_3'] ?? null,
+            'organic_keywords_top10' => $metrics['organic_keywords_1_10'] ?? null,
+            'impressions' => $metrics['impressions'] ?? null,
+            'ahrefs_rank' => $metrics['ahrefs_rank'] ?? null,
         ];
     }
 

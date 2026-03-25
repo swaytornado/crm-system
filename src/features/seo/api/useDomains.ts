@@ -108,18 +108,18 @@ export function useDeleteDomain() {
   })
 }
 
-export function useCollectDomainMetrics(id: number) {
+export function useCollectDomainMetrics() {
   const queryClient = useQueryClient()
 
   return useMutation({
-    mutationFn: async () => {
+    mutationFn: async (id: number) => {
       await apiClient.post(`/domains/${id}/collect`)
     },
     onSuccess: () => {
-      // Invalidate metrics queries after short delay
+      // Invalidate all domain-related queries after short delay
       setTimeout(() => {
-        queryClient.invalidateQueries({ queryKey: domainKeys.metrics(id) })
-        queryClient.invalidateQueries({ queryKey: domainKeys.detail(id) })
+        queryClient.invalidateQueries({ queryKey: domainKeys.all() })
+        queryClient.invalidateQueries({ queryKey: domainKeys.stats() })
       }, 5000)
     },
   })

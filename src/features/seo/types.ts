@@ -65,15 +65,33 @@ export interface DomainMetric {
   good_links: number | null
   articles_count: number | null
   pages_in_top: number | null
+  impressions: number | null
+  ahrefs_rank: number | null
   metric_date: string
   source: MetricSource
+  // Deltas
   dr_delta: number | null
-  dr_change_label: string | null
-  dr_change_color: string | null
+  ur_delta: number | null
   traffic_delta: number | null
-  traffic_change_label: string | null
-  traffic_change_color: string | null
   backlinks_delta: number | null
+  organic_keywords_delta: number | null
+  do_follow_links_delta: number | null
+  no_follow_links_delta: number | null
+  toxic_links_delta: number | null
+  good_links_delta: number | null
+  traffic_value_delta: number | null
+  referring_domains_delta: number | null
+  total_pages_delta: number | null
+  indexed_pages_delta: number | null
+  pages_in_top_delta: number | null
+  articles_count_delta: number | null
+  impressions_delta: number | null
+  ahrefs_rank_delta: number | null
+  // Computed change labels/colors (optional, derived on backend)
+  dr_change_label?: string | null
+  dr_change_color?: string | null
+  traffic_change_label?: string | null
+  traffic_change_color?: string | null
   domain?: {
     id: number
     name: string

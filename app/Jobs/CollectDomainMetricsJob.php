@@ -71,7 +71,7 @@ class CollectDomainMetricsJob implements ShouldQueue
                     'domain_id' => $domain->id,
                     'dr' => $ahrefsMetrics['dr'] ?? null,
                     'ur' => $ahrefsMetrics['ur'] ?? null,
-                    'backlinks_count' => $ahrefsMetrics['backlinks_count'] ?? null,
+                    'backlinks_count' => $ahrefsMetrics['backlinks_count'] ?? $ahrefsLinks['total_links'] ?? null,
                     'referring_domains' => $ahrefsMetrics['referring_domains'] ?? null,
                     'traffic' => $ahrefsMetrics['traffic'] ?? null,
                     'traffic_value' => $ahrefsMetrics['traffic_value'] ?? null,
@@ -82,6 +82,8 @@ class CollectDomainMetricsJob implements ShouldQueue
                     'no_follow_links' => $ahrefsLinks['no_follow_links'] ?? null,
                     'toxic_links' => $ahrefsLinks['toxic_links'] ?? null,
                     'good_links' => $ahrefsLinks['good_links'] ?? null,
+                    'impressions' => $ahrefsMetrics['impressions'] ?? null,
+                    'ahrefs_rank' => $ahrefsMetrics['ahrefs_rank'] ?? null,
                     'source' => 'ahrefs',
                     'metric_date' => today()->toDateString(),
                 ]);
