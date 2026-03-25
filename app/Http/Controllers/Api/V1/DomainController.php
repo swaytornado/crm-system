@@ -20,7 +20,7 @@ use Illuminate\Http\Resources\Json\ResourceCollection;
 class DomainController extends Controller
 {
     /**
-     * Список доменов с фильтрами и пагинацией
+     * Список доменов с фильтрами (ВСЕ домены, пагинация на фронте)
      */
     public function index(Request $request): ResourceCollection
     {
@@ -55,12 +55,23 @@ class DomainController extends Controller
             $query->where('name', 'like', "%{$search}%");
         }
 
-        // Сортировка
+        // Сортировка ТОЛЬКО по полям домена (метрики - на фронте)
         $sortBy = $request->get('sort_by', 'created_at');
         $sortDir = $request->get('sort_dir', 'desc');
-        $query->orderBy($sortBy, $sortDir);
 
-        $domains = $query->paginate($request->get('per_page', 25));
+        $allowedSort = ['name', 'status', 'created_at', 'updated_at', 'expires_at', 'monitor_enabled', 'days_until_expiry'];
+
+        if ($sortBy === 'days_until_expiry') {
+            $query->orderBy('expires_at', $sortDir);
+        } elseif (in_array($sortBy, $allowedSort)) {
+            $query->orderBy($sortBy, $sortDir);
+        } else {
+            // Для метрик игнорируем сортировку на бэкенде
+            $query->orderBy('created_at', 'desc');
+        }
+
+        // Получаем ВСЕ домены (пагинация на фронте)
+        $domains = $query->get();
 
         return DomainResource::collection($domains);
     }

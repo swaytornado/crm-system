@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { apiClient } from '@/services/api-client'
-import type { Domain, DomainFilters, DomainsResponse, CreateDomainData } from '../types'
+import type { Domain, DomainFilters, DomainsResponse, CreateDomainData, DomainStatsResponse } from '../types'
 
 // Query keys factory
 export const domainKeys = {
@@ -59,7 +59,8 @@ export function useDomainStats() {
   return useQuery({
     queryKey: domainKeys.stats(),
     queryFn: async () => {
-      return await apiClient.get('/domains/stats')
+      const response = await apiClient.get<DomainStatsResponse>('/domains/stats')
+      return response.data
     },
     staleTime: 300_000, // 5 minutes
   })
@@ -150,20 +151,20 @@ export function useImportDomains() {
       console.log('Import payload:', { domains: payload.domains, status: payload.status, monitor_enabled: payload.monitor_enabled })
 
       try {
-        const response = await apiClient.post('/domains/import', {
+        const response = await apiClient.post<{ created?: number; restored?: number; skipped?: number; errors?: Array<{ domain: string; error: string }> }>('/domains/import', {
           domains: payload.domains,
           status: payload.status,
           monitor_enabled: payload.monitor_enabled
         })
         console.log('Import response:', response)
-        if (response.errors && response.errors.length > 0) {
-          console.log('Import errors:', response.errors)
+        if (response.data.errors && response.data.errors.length > 0) {
+          console.log('Import errors:', response.data.errors)
           // Log each error's domain and message
-          response.errors.forEach((err: any) => {
+          response.data.errors.forEach((err) => {
             console.log(`Domain: ${err.domain}, Error: ${err.error}`)
           })
         }
-        return response
+        return response.data
       } catch (error: any) {
         console.log('Import request failed:', error)
         throw error
@@ -183,7 +184,7 @@ export function useClearDomains() {
     mutationFn: async (status?: string) => {
       const params = status ? { status } : {}
       const response = await apiClient.post('/domains/clear', params)
-      return response
+      return response.data
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: domainKeys.all() })

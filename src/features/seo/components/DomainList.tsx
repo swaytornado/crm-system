@@ -1,30 +1,138 @@
-import { useState } from 'react'
-import { useDomains, useCreateDomain, useDeleteDomain, useCollectDomainMetrics, useCollectAllDomains, useDomainStats, useImportDomains, useClearDomains } from '../api/useDomains'
-import type { DomainFilters, Domain } from '../types'
-import { Button } from '@/components/ui/Button'
-import { Input } from '@/components/ui/Input'
-import { Badge } from '@/components/ui/Badge'
-import { Card } from '@/components/ui/Card'
-import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/Dialog'
-import { Label } from '@/components/ui/Label'
+import {useState, useMemo} from 'react'
+import {
+  useDomains,
+  useCreateDomain,
+  useDeleteDomain,
+  useCollectAhrefsData,
+  useCollectAllDomains,
+  useDomainStats,
+  useImportDomains,
+  useClearDomains
+} from '../api'
+import type {Domain, DomainStatus} from '../types'
+import {Button} from '@/components/ui/Button'
+import {Input} from '@/components/ui/Input'
+import {Badge} from '@/components/ui/Badge'
+import {Card} from '@/components/ui/Card'
+import {Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger} from '@/components/ui/Dialog'
+import {Label} from '@/components/ui/Label'
 
 export function DomainList() {
-  const [filters, setFilters] = useState<DomainFilters>({ per_page: 25, page: 1 })
+  // Состояние UI (фильтры, сортировка, пагинация) - НЕ идут в API
+  const [uiFilters, setUiFilters] = useState<{
+    search?: string
+    status?: DomainStatus
+    monitor_enabled?: boolean
+    sort_by: string
+    sort_dir: 'asc' | 'desc'
+    page: number
+    per_page: number
+  }>({
+    search: '',
+    status: undefined,
+    monitor_enabled: undefined,
+    sort_by: 'created_at',
+    sort_dir: 'desc',
+    page: 1,
+    per_page: 25,
+  })
+
   const [isCreateModalOpen, setIsCreateModalOpen] = useState(false)
   const [isImportModalOpen, setIsImportModalOpen] = useState(false)
-  const [newDomain, setNewDomain] = useState({ name: '', status: 'active' as const })
+  const [newDomain, setNewDomain] = useState({name: '', status: 'active' as const})
   const [importText, setImportText] = useState('')
   const [importStatus, setImportStatus] = useState('dropped' as const)
   const [importMonitor, setImportMonitor] = useState(true)
 
-  const { data, isLoading, refetch } = useDomains(filters)
-  const { data: stats } = useDomainStats()
+  // Загружаем ВСЕ домены один раз (без пагинации/сортировки)
+  const {data, isLoading, refetch} = useDomains({all: true})
+  const {data: stats} = useDomainStats()
   const createDomain = useCreateDomain()
   const deleteDomain = useDeleteDomain()
-  const collectMetrics = useCollectDomainMetrics()
+  const collectAhrefsData = useCollectAhrefsData()
   const collectAll = useCollectAllDomains()
   const importDomains = useImportDomains()
   const clearDomains = useClearDomains()
+
+  // Локальная обработка данных: фильтрация, сортировка, пагинация
+  const processedData = useMemo(() => {
+    if (!data?.data) return []
+
+    let items = [...data.data]
+
+    // Фильтрация по поиску
+    if (uiFilters.search) {
+      const searchLower = uiFilters.search.toLowerCase()
+      items = items.filter(domain => domain.name.toLowerCase().includes(searchLower))
+    }
+
+    // Фильтрация по статусу
+    if (uiFilters.status) {
+      items = items.filter(domain => domain.status.value === uiFilters.status)
+    }
+
+    // Фильтрация по мониторингу
+    if (uiFilters.monitor_enabled !== undefined) {
+      items = items.filter(domain => domain.monitor_enabled === uiFilters.monitor_enabled)
+    }
+
+    // Сортировка
+    if (uiFilters.sort_by) {
+      items.sort((a, b) => {
+        const dir = uiFilters.sort_dir === 'desc' ? -1 : 1
+
+        // Поля домена
+        if (uiFilters.sort_by === 'name') {
+          return a.name.localeCompare(b.name) * dir
+        }
+        if (uiFilters.sort_by === 'days_until_expiry') {
+          const aVal = a.days_until_expiry ?? (dir === 1 ? Infinity : -Infinity)
+          const bVal = b.days_until_expiry ?? (dir === 1 ? Infinity : -Infinity)
+          return (aVal - bVal) * dir
+        }
+        if (['created_at', 'updated_at', 'expires_at'].includes(uiFilters.sort_by)) {
+          const aVal = new Date((a as any)[uiFilters.sort_by] || 0).getTime()
+          const bVal = new Date((b as any)[uiFilters.sort_by] || 0).getTime()
+          return (aVal - bVal) * dir
+        }
+        if (uiFilters.sort_by === 'monitor_enabled') {
+          return (a.monitor_enabled === b.monitor_enabled)
+            ? 0
+            : (a.monitor_enabled ? -1 : 1) * dir
+        }
+
+        // Поля метрик
+        const aMetric = a.last_metric
+        const bMetric = b.last_metric
+
+        const getMetricValue = (metric: any, field: string) => {
+          if (!metric) return 0
+          const val = metric[field as keyof typeof metric]
+          return val === null || val === undefined ? 0 : Number(val)
+        }
+
+        const aVal = getMetricValue(aMetric, uiFilters.sort_by)
+        const bVal = getMetricValue(bMetric, uiFilters.sort_by)
+
+        return (aVal - bVal) * dir
+      })
+    }
+
+    return items
+  }, [data, uiFilters])
+
+  const totalPages = useMemo(() => {
+    const perPage = uiFilters.per_page || 25
+    return Math.ceil(processedData.length / perPage)
+  }, [processedData, uiFilters.per_page])
+
+  const paginatedData = useMemo(() => {
+    const page = uiFilters.page || 1
+    const perPage = uiFilters.per_page || 25
+    const start = (page - 1) * perPage
+    const end = start + perPage
+    return processedData.slice(start, end)
+  }, [processedData, uiFilters.page, uiFilters.per_page])
 
   const handleClearAll = () => {
     if (confirm('Удалить ВСЕ домены? Это действие необратимо!')) {
@@ -41,7 +149,7 @@ export function DomainList() {
     createDomain.mutate(newDomain, {
       onSuccess: () => {
         setIsCreateModalOpen(false)
-        setNewDomain({ name: '', status: 'active' })
+        setNewDomain({name: '', status: 'active'})
         refetch()
       },
     })
@@ -56,8 +164,8 @@ export function DomainList() {
   }
 
   const handleCollect = (id: number) => {
-    collectMetrics.mutate(id, {
-      onSuccess: () => alert('Сбор метрик запущен'),
+    collectAhrefsData.mutate(id, {
+      onSuccess: () => alert('Сбор данных Ahrefs запущен'),
     })
   }
 
@@ -107,7 +215,7 @@ export function DomainList() {
     )
   }
 
-  const renderDelta = (value: number | null | undefined, field?: string) => {
+  const renderDelta = (value: number | null | undefined) => {
     if (value === null || value === undefined) return '-'
     if (value === 0) return <span className="text-gray-500">0</span>
     const color = value > 0 ? 'text-green-600' : 'text-red-600'
@@ -126,6 +234,42 @@ export function DomainList() {
     )
   }
 
+  const handleSort = (column: string) => {
+    setUiFilters(prev => ({
+      ...prev,
+      sort_by: column,
+      sort_dir: prev.sort_by === column && prev.sort_dir === 'asc' ? 'desc' : 'asc',
+      page: 1,
+    }))
+  }
+
+  const SortIcon = ({column}: { column: string }) => {
+    if (uiFilters.sort_by !== column) {
+      return <span className="text-gray-400 ml-1">↕</span>
+    }
+    return (
+      <span className="ml-1">
+        {uiFilters.sort_dir === 'asc' ? '↑' : '↓'}
+      </span>
+    )
+  }
+
+  const handleSearch = (value: string) => {
+    setUiFilters(prev => ({
+      ...prev,
+      search: value || undefined,
+      page: 1,
+    }))
+  }
+
+  const handleStatusChange = (value: string) => {
+    setUiFilters(prev => ({
+      ...prev,
+      status: value === 'all' ? undefined : value as DomainStatus,
+      page: 1,
+    }))
+  }
+
   return (
     <div className="space-y-6">
       {/* Header */}
@@ -135,7 +279,14 @@ export function DomainList() {
           {stats && (
             <p className="text-sm text-gray-600 mt-1">
               Всего: {stats.total} | Активных: {stats.active} | На мониторинге: {stats.monitoring}
-              {stats.expiring_soon > 0 && ` | <span className="text-red-600">Истекают: {stats.expiring_soon}</span>`}
+              {stats.expiring_soon > 0 && (
+                <>
+                  {' | '}
+                  <span className="text-red-600">
+                    Истекают: {stats.expiring_soon}
+                  </span>
+                </>
+              )}
             </p>
           )}
         </div>
@@ -150,16 +301,16 @@ export function DomainList() {
           <Button
             variant="outline"
             onClick={handleCollectAll}
-            disabled={collectAll.isPending}
+            disabled={false}
           >
-            {collectAll.isPending ? 'Запущено...' : 'Собрать все метрики'}
+            Собрать все метрики
           </Button>
           <Button
             variant="destructive"
             onClick={handleClearAll}
-            disabled={clearDomains.isPending}
+            disabled={false}
           >
-            {clearDomains.isPending ? 'Удаление...' : '🗑 Очистить'}
+            🗑 Очистить
           </Button>
           <Dialog open={isImportModalOpen} onOpenChange={setIsImportModalOpen}>
             <DialogTrigger asChild>
@@ -242,7 +393,7 @@ export function DomainList() {
                     id="domain-name"
                     placeholder="example.com"
                     value={newDomain.name}
-                    onChange={(e) => setNewDomain({ ...newDomain, name: e.target.value })}
+                    onChange={(e) => setNewDomain({...newDomain, name: e.target.value})}
                   />
                 </div>
                 <div className="flex gap-2">
@@ -271,18 +422,14 @@ export function DomainList() {
         <div className="flex gap-4">
           <Input
             placeholder="Поиск по домену..."
-            value={filters.search || ''}
-            onChange={(e) => setFilters({ ...filters, search: e.target.value || undefined, page: 1 })}
+            value={uiFilters.search || ''}
+            onChange={(e) => handleSearch(e.target.value)}
             className="max-w-xs"
           />
           <select
             className="border rounded px-3 py-2"
-            value={filters.status || 'all'}
-            onChange={(e) => setFilters({
-              ...filters,
-              status: e.target.value === 'all' ? undefined : e.target.value as any,
-              page: 1,
-            })}
+            value={uiFilters.status || 'all'}
+            onChange={(e) => handleStatusChange(e.target.value)}
           >
             <option value="all">Все статусы</option>
             <option value="active">Активные</option>
@@ -298,35 +445,83 @@ export function DomainList() {
         <Card className="p-8 text-center">
           <p className="text-gray-500">Загрузка...</p>
         </Card>
-      ) : data?.data && data.data.length > 0 ? (
+      ) : paginatedData.length > 0 ? (
         <Card className="overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[900px]">
               <thead className="bg-gray-50">
-                <tr>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Домен</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Статус</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">DR</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">UR</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Трафик</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Ключи</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Покази</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Traffic Value</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Беклінки</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Реф. домени</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">DoFollow</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">NoFollow</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Good</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Toxic</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Ahrefs Rank</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Истекает</th>
-                  <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Действия</th>
-                </tr>
+              <tr>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('name')}>
+                  Домен <SortIcon column="name"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('status')}>
+                  Статус <SortIcon column="status"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('dr')}>
+                  DR <SortIcon column="dr"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('ur')}>
+                  UR <SortIcon column="ur"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('traffic')}>
+                  Трафик <SortIcon column="traffic"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('organic_keywords')}>
+                  Ключи <SortIcon column="organic_keywords"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('impressions')}>
+                  Покази <SortIcon column="impressions"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('traffic_value')}>
+                  Traffic Value <SortIcon column="traffic_value"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('backlinks_count')}>
+                  Беклінки <SortIcon column="backlinks_count"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('referring_domains')}>
+                  Реф. домени <SortIcon column="referring_domains"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('do_follow_links')}>
+                  DoFollow <SortIcon column="do_follow_links"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('no_follow_links')}>
+                  NoFollow <SortIcon column="no_follow_links"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('good_links')}>
+                  Good <SortIcon column="good_links"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('toxic_links')}>
+                  Toxic <SortIcon column="toxic_links"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('ahrefs_rank')}>
+                  Ahrefs Rank <SortIcon column="ahrefs_rank"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-100"
+                    onClick={() => handleSort('days_until_expiry')}>
+                  Истекает <SortIcon column="days_until_expiry"/>
+                </th>
+                <th className="px-2 py-3 text-left text-sm font-medium text-gray-700">Действия</th>
+              </tr>
               </thead>
               <tbody>
-                {data.data.map((domain) => {
-                  const metric = domain.last_metric
-                  return (
+              {paginatedData.map((domain) => {
+                const metric = domain.last_metric
+                return (
                   <tr key={domain.id} className="border-t hover:bg-gray-50">
                     <td className="px-2 py-3">
                       <div>
@@ -336,47 +531,64 @@ export function DomainList() {
                         )}
                       </div>
                     </td>
+
                     <td className="px-2 py-3">{renderStatusBadge(domain.status)}</td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.dr, metric?.dr_delta)}
                     </td>
-                    <td className="px-2 py-3">{metric?.ur ?? '-'}</td>
+
+                    <td className="px-2 py-3">
+                      {renderMetricWithDelta(metric?.ur, metric?.ur_delta)}
+                    </td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.traffic, metric?.traffic_delta)}
                     </td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.organic_keywords, metric?.organic_keywords_delta)}
                     </td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.impressions, metric?.impressions_delta)}
                     </td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.traffic_value, metric?.traffic_value_delta)}
                     </td>
+
                     <td className="px-2 py-3">{metric?.backlinks_count ?? '-'}</td>
                     <td className="px-2 py-3">{metric?.referring_domains ?? '-'}</td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.do_follow_links, metric?.do_follow_links_delta)}
                     </td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.no_follow_links, metric?.no_follow_links_delta)}
                     </td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.good_links, metric?.good_links_delta)}
                     </td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.toxic_links, metric?.toxic_links_delta)}
                     </td>
+
                     <td className="px-2 py-3">
                       {renderMetricWithDelta(metric?.ahrefs_rank, metric?.ahrefs_rank_delta)}
                     </td>
+
                     <td className="px-2 py-3">
                       {domain.expires_at ? (
                         <span className={domain.is_expiring_soon ? 'text-red-600 font-medium' : ''}>
-                          {domain.days_until_expiry} дн.
-                        </span>
+                                                {domain.days_until_expiry} дн.
+                                            </span>
                       ) : '-'}
                     </td>
+
                     <td className="px-2 py-3">
                       <div className="flex gap-2">
                         <Button
@@ -397,7 +609,8 @@ export function DomainList() {
                       </div>
                     </td>
                   </tr>
-                )})}
+                )
+              })}
               </tbody>
             </table>
           </div>
@@ -409,22 +622,22 @@ export function DomainList() {
       )}
 
       {/* Pagination */}
-      {data?.meta && data.meta.last_page > 1 && (
+      {totalPages > 1 && (
         <div className="flex items-center justify-center gap-2">
           <Button
             variant="outline"
-            disabled={!data.meta.current_page || data.meta.current_page <= 1}
-            onClick={() => setFilters({ ...filters, page: (data.meta.current_page || 1) - 1 })}
+            disabled={uiFilters.page <= 1}
+            onClick={() => setUiFilters(prev => ({...prev, page: prev.page - 1}))}
           >
             ←
           </Button>
           <span className="px-4">
-            Страница {data.meta.current_page} из {data.meta.last_page}
+            Страница {uiFilters.page} из {totalPages}
           </span>
           <Button
             variant="outline"
-            disabled={!data.meta.current_page || data.meta.current_page >= data.meta.last_page}
-            onClick={() => setFilters({ ...filters, page: (data.meta.current_page || 0) + 1 })}
+            disabled={uiFilters.page >= totalPages}
+            onClick={() => setUiFilters(prev => ({...prev, page: prev.page + 1}))}
           >
             →
           </Button>

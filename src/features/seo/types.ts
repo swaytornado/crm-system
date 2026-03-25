@@ -131,6 +131,7 @@ export interface DomainFilters {
   sort_dir?: 'asc' | 'desc'
   page?: number
   per_page?: number
+  all?: boolean
 }
 
 export interface DomainsResponse {
@@ -141,6 +142,13 @@ export interface DomainsResponse {
     per_page: number
     total: number
   }
+}
+
+export interface DomainStatsResponse {
+  total: number
+  active: number
+  monitoring: number
+  expiring_soon: number
 }
 
 // Create/Update types
@@ -160,7 +168,16 @@ export type CreateDomainData = Omit<Domain,
 > & {
   status?: DomainStatus
   project_id?: number
-}
+} & Partial<Pick<Domain,
+  | 'registered_at'
+  | 'expires_at'
+  | 'monitor_enabled'
+  | 'ahrefs_target'
+  | 'tags'
+  | 'notes'
+  | 'ahrefs_last_error'
+  | 'ahrefs_checked_at'
+>>
 
 export type CreateProjectData = Omit<Project,
   | 'id'

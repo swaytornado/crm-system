@@ -148,6 +148,64 @@ class AhrefsService
     }
 
     /**
+     * Получить полную сводку по домену (объединяет все метрики)
+     */
+    public function getFullDomainMetrics(string $domain): array
+    {
+        $target = $this->formatTarget($domain);
+
+        // Единый запрос для всех основных метрик
+        $response = $this->request('/site-explorer/metrics', [
+            'target' => $target,
+            'mode' => 'subdomains',
+            'date' => today()->toDateString(),
+            'select' => [
+                'domain_rating',
+                'url_rating',
+                'backlinks',
+                'referring_domains',
+                'traffic',
+                'traffic_value',
+                'organic_keywords',
+                'organic_keywords_1_3',
+                'organic_keywords_1_10',
+                'impressions',
+                'ahrefs_rank',
+            ],
+        ]);
+
+        if (!$response) {
+            return [];
+        }
+
+        $metrics = $response['metrics'] ?? [];
+
+        // Также получаем статистику по ссылкам
+        $backlinksSummary = $this->getBacklinksSummary($domain);
+
+        return [
+            // Основные метрики
+            'dr' => $metrics['domain_rating'] ?? null,
+            'ur' => $metrics['url_rating'] ?? null,
+            'backlinks_count' => $metrics['backlinks'] ?? null,
+            'referring_domains' => $metrics['referring_domains'] ?? null,
+            'traffic' => $metrics['traffic'] ?? null,
+            'traffic_value' => $metrics['traffic_value'] ?? null,
+            'organic_keywords' => $metrics['organic_keywords'] ?? null,
+            'organic_keywords_top3' => $metrics['organic_keywords_1_3'] ?? null,
+            'organic_keywords_top10' => $metrics['organic_keywords_1_10'] ?? null,
+            'impressions' => $metrics['impressions'] ?? null,
+            'ahrefs_rank' => $metrics['ahrefs_rank'] ?? null,
+            // Метрики по ссылкам
+            'do_follow_links' => $backlinksSummary['do_follow_links'] ?? null,
+            'no_follow_links' => $backlinksSummary['no_follow_links'] ?? null,
+            'total_links' => $backlinksSummary['total_links'] ?? null,
+            'toxic_links' => $backlinksSummary['toxic_links'] ?? null,
+            'good_links' => $backlinksSummary['good_links'] ?? null,
+        ];
+    }
+
+    /**
      * Получить органический трафик и ключи
      */
     public function getTrafficStats(string $domain): array
