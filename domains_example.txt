@@ -1,0 +1,5 @@
+example.com
+test-domain.net
+my-site.org
+awesome-site.co
+drop-domain.info

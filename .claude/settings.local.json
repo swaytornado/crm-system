@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php:*)",
+      "Bash(composer:*)",
+      "Bash(npm --version)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(git ls-remote:*)",
+      "Bash(npm install:*)",
+      "Bash(chmod:*)",
+      "Bash(dir:*)",
+      "Bash(findstr 3310)",
+      "Bash(mysql -h127.0.0.1 -P3310 -u root -p -e \"SHOW DATABASES;\")",
+      "Bash(findstr php.exe)",
+      "WebSearch",
+      "Bash(where php:*)",
+      "Bash(mysql:*)",
+      "Bash(cd:*)",
+      "Bash(rm -f 2024_01_01_000004_create_pipelines_table.php)",
+      "Bash(rm -f 2024_01_01_000005_create_pipeline_stages_table.php)",
+      "Bash(ls -1 2025_03_22_*.php)",
+      "Bash(mv 2025_03_22_000004_create_deals_table.php 2025_03_22_000005_create_deals_table.php)",
+      "Bash(mv 2025_03_22_000005_create_pipelines_table.php 2025_03_22_000003_create_pipelines_table.php)",
+      "Bash(mv 2025_03_22_000006_create_pipeline_stages_table.php 2025_03_22_000004_create_pipeline_stages_table.php)",
+      "Bash(sed -i 's/->constrained\\(\\)/->constrained\\(''''deals''''\\)/g' 2025_03_22_000007_create_tasks_table.php)",
+      "Bash(sed -i 's/->constrained\\(\\)/->constrained\\(''''deals''''\\)/g' 2025_03_22_000008_create_documents_table.php)",
+      "Bash(sed -i 's/->constrained\\(\\)/->constrained\\(''''deals''''\\)/g' 2025_03_22_000009_create_activities_table.php)",
+      "Bash(sed -i 's/->constrained\\(\\)/->constrained\\(''''deals''''\\)/g' 2025_03_22_000012_create_notes_table.php)",
+      "Bash(sed -i 's/->constrained\\(\\)/->constrained\\(''''tags''''\\)/g' 2025_03_22_000011_create_taggables_table.php)",
+      "Bash(sed -i 's/->constrained\\(\\)/->constrained\\(''''users''''\\)/g' 2025_03_22_000013_create_shares_table.php)",
+      "Bash(curl:*)",
+      "Bash(copy:*)",
+      "Bash(php artisan:*)",
+      "Bash(TOKEN=\"5|zPrO56e9YrxjiOpKiZmJFeV6Fjrp7tY4dVAtaSmB95182609\")",
+      "Bash(tasklist)",
+      "Bash(npm run:*)",
+      "Bash(python -m json.tool)"
+    ]
+  }
+}
