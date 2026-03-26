@@ -281,6 +281,18 @@ export function DomainList() {
     }))
   }
 
+  const formatMetricDateLabel = (metricDate: string | null | undefined) => {
+    if (!metricDate) return null
+
+    const today = new Date().toISOString().slice(0, 10)
+
+    if (metricDate === today) {
+      return 'Метрики за сегодня'
+    }
+
+    return `Метрики за ${metricDate}`
+  }
+
   return (
     <div className="space-y-6">
       {/* Header */}
@@ -537,6 +549,11 @@ export function DomainList() {
                     <td className="px-2 py-3">
                       <div>
                         <div className="font-medium">{domain.name}</div>
+                        {domain.last_metric_date && (
+                          <div className="text-xs text-amber-700">
+                            {formatMetricDateLabel(domain.last_metric_date)}
+                          </div>
+                        )}
                         {domain.ahrefs_last_error && (
                           <div className="text-xs text-red-600">{domain.ahrefs_last_error}</div>
                         )}

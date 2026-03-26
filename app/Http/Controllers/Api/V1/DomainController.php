@@ -26,7 +26,7 @@ class DomainController extends Controller
     {
         $query = Domain::query()
             ->with(['project', 'creator', 'metrics' => function ($query) {
-                $query->latest()->limit(1);
+                $query->orderByDesc('metric_date')->limit(30);
             }]);
 
         // Фильтр по проекту

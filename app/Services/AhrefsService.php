@@ -11,7 +11,7 @@ class AhrefsService
     private string $baseUrl = 'https://api.ahrefs.com/v3';
     private int $rateLimit; // запросов в секунду
     private bool $sslVerification = true;
-    private ?int $lastRequestTime = null;
+    private ?float $lastRequestTime = null;
 
     public function __construct()
     {
@@ -36,35 +36,28 @@ class AhrefsService
             'target' => $target,
             'mode' => 'subdomains',
             'date' => today()->toDateString(),
-            'select' => [
-                'domain_rating',
-                'url_rating',
-                'backlinks',
-                'referring_domains',
-                'traffic',
-                'traffic_value',
-                'organic_keywords',
-                'organic_keywords_1_3',
-                'organic_keywords_1_10',
-                'impressions',
-                'ahrefs_rank',
-            ],
+            'select' => 'domain_rating,url_rating,backlinks,referring_domains,traffic,traffic_value,organic_keywords,organic_keywords_1_3,organic_keywords_1_10,impressions,ahrefs_rank',
         ]);
 
         $metrics = $response['metrics'] ?? [];
 
+        // Ahrefs API returns different field names than expected
+        // org_traffic and org_cost are in units of 10 (per API docs)
+        $orgTraffic = $metrics['org_traffic'] ?? null;
+        $orgCost = $metrics['org_cost'] ?? null;
+
         return [
-            'dr' => $metrics['domain_rating'] ?? null,
-            'ur' => $metrics['url_rating'] ?? null,
-            'backlinks_count' => $metrics['backlinks'] ?? null,
-            'referring_domains' => $metrics['referring_domains'] ?? null,
-            'traffic' => $metrics['traffic'] ?? null,
-            'traffic_value' => $metrics['traffic_value'] ?? null,
-            'organic_keywords' => $metrics['organic_keywords'] ?? null,
-            'organic_keywords_top3' => $metrics['organic_keywords_1_3'] ?? null,
-            'organic_keywords_top10' => $metrics['organic_keywords_1_10'] ?? null,
-            'impressions' => $metrics['impressions'] ?? null,
-            'ahrefs_rank' => $metrics['ahrefs_rank'] ?? null,
+            'dr' => null, // domain_rating not available in metrics endpoint; will be set in getFullDomainMetrics from backlinks data
+            'ur' => null, // url_rating not available in metrics endpoint; will be set in getFullDomainMetrics from backlinks data
+            'backlinks_count' => null, // Not available in metrics endpoint; will be set in getFullDomainMetrics from backlinks summary
+            'referring_domains' => null, // Not available in metrics endpoint
+            'traffic' => $orgTraffic !== null ? $orgTraffic * 10 : null, // Convert from units of 10 to actual traffic
+            'traffic_value' => $orgCost !== null ? $orgCost * 10 : null, // Convert from units of 10 to actual value in cents
+            'organic_keywords' => $metrics['org_keywords'] ?? null,
+            'organic_keywords_top3' => $metrics['org_keywords_1_3'] ?? null,
+            'organic_keywords_top10' => null, // Not directly available in metrics endpoint
+            'impressions' => null, // Not available in metrics endpoint
+            'ahrefs_rank' => null, // Not available in metrics endpoint
         ];
     }
 
@@ -75,27 +68,27 @@ class AhrefsService
     {
         $target = $this->formatTarget($domain);
 
-        $response = $this->request('/site-explorer/backlinks', [
+        $response = $this->request('/site-explorer/all-backlinks', [
             'target' => $target,
             'mode' => 'subdomains',
             'limit' => $limit,
-            'order_by' => 'domain_rating:desc',
-            'where' => ['dofollow' => 'lt|1'], // Все ссылки, не только dofollow
+            'order_by' => 'domain_rating_source:desc',
+            'select' => 'url_from,url_to,domain_rating_source,url_rating_source,is_dofollow,first_seen,last_seen,anchor',
         ]);
 
-        if (!$response) {
+        if (!$response || empty($response['backlinks'])) {
             return [];
         }
 
-        $backlinks = $response['backlinks'] ?? [];
+        $backlinks = $response['backlinks'];
 
         return collect($backlinks)->map(function ($link) {
             return [
                 'url_from' => $link['url_from'] ?? null,
                 'url_to' => $link['url_to'] ?? null,
-                'domain_rating' => $link['domain_rating'] ?? null,
-                'url_rating' => $link['url_rating'] ?? null,
-                'dofollow' => $link['dofollow'] ?? false,
+                'domain_rating' => $link['domain_rating_source'] ?? null,
+                'url_rating' => $link['url_rating_source'] ?? null,
+                'dofollow' => $link['is_dofollow'] === true || $link['is_dofollow'] == 1,
                 'first_seen' => $link['first_seen'] ?? null,
                 'last_seen' => $link['last_seen'] ?? null,
                 'anchor' => $link['anchor'] ?? null,
@@ -110,33 +103,39 @@ class AhrefsService
     {
         $target = $this->formatTarget($domain);
 
-        // Сначала получаем dofollow ссылки
-        $responseDofollow = $this->request('/site-explorer/backlinks', [
+        // Запрашиваем backlinks с нужными полями для анализа
+        // Используем all-backlinks endpoint и получаем до 1000 ссылок для анализа
+        $response = $this->request('/site-explorer/all-backlinks', [
             'target' => $target,
             'mode' => 'subdomains',
-            'limit' => 1,
-            'where' => ['dofollow' => 'gt|0'],
-            'select' => ['*', 'count'],
+            'limit' => 1000,
+            'select' => 'is_dofollow,domain_rating_source,url_rating_source',
         ]);
 
-        // И все ссылки
-        $responseAll = $this->request('/site-explorer/backlinks', [
-            'target' => $target,
-            'mode' => 'subdomains',
-            'limit' => 1,
-            'select' => ['*', 'count'],
-        ]);
+        if (!$response || empty($response['backlinks'])) {
+            return [
+                'do_follow_links' => 0,
+                'no_follow_links' => 0,
+                'total_links' => 0,
+                'toxic_links' => 0,
+                'good_links' => 0,
+            ];
+        }
 
-        $doFollowCount = $responseDofollow['backlinks'][0]['count'] ?? 0;
-        $totalCount = $responseAll['backlinks'][0]['count'] ?? 0;
+        $backlinks = $response['backlinks'];
 
-        // Получаем ссылки для анализа качества (первые 100)
-        $backlinks = $this->getBacklinks($domain, 100);
+        // Подсчитываем dofollow/no-follow
+        $doFollowCount = collect($backlinks)->filter(function ($link) {
+            return $link['is_dofollow'] === true || $link['is_dofollow'] == 1;
+        })->count();
+        $totalCount = count($backlinks);
 
-        // Анализируем качество ссылок
+        // Анализируем качество ссылок на основе domain_rating_source
         $toxicCount = collect($backlinks)->filter(function ($link) {
+            $dr = (int)($link['domain_rating_source'] ?? 0);
+            $ur = (int)($link['url_rating_source'] ?? 0);
             // Считаем токсичными: DR < 10 или URL Rating < 5
-            return ($link['domain_rating'] ?? 0) < 10 || ($link['url_rating'] ?? 0) < 5;
+            return $dr < 10 || $ur < 5;
         })->count();
 
         return [
@@ -144,7 +143,7 @@ class AhrefsService
             'no_follow_links' => $totalCount - $doFollowCount,
             'total_links' => $totalCount,
             'toxic_links' => $toxicCount,
-            'good_links' => count($backlinks) - $toxicCount,
+            'good_links' => $totalCount - $toxicCount,
         ];
     }
 
@@ -160,19 +159,7 @@ class AhrefsService
             'target' => $target,
             'mode' => 'subdomains',
             'date' => today()->toDateString(),
-            'select' => [
-                'domain_rating',
-                'url_rating',
-                'backlinks',
-                'referring_domains',
-                'traffic',
-                'traffic_value',
-                'organic_keywords',
-                'organic_keywords_1_3',
-                'organic_keywords_1_10',
-                'impressions',
-                'ahrefs_rank',
-            ],
+            'select' => 'domain_rating,url_rating,backlinks,referring_domains,traffic,traffic_value,organic_keywords,organic_keywords_1_3,organic_keywords_1_10,impressions,ahrefs_rank',
         ]);
 
         if (!$response) {
@@ -181,22 +168,47 @@ class AhrefsService
 
         $metrics = $response['metrics'] ?? [];
 
-        // Также получаем статистику по ссылкам
+        // Также получаем статистику по ссылкам (использует новый all-backlinks endpoint)
         $backlinksSummary = $this->getBacklinksSummary($domain);
 
+        // Try to get Domain Rating and URL Rating from backlinks data
+        // We'll make a separate call to get a sample of backlinks with DR/UR fields
+        $drUrsample = $this->request('/site-explorer/all-backlinks', [
+            'target' => $target,
+            'mode' => 'subdomains',
+            'limit' => 10,
+            'select' => 'domain_rating_source,url_rating_source',
+        ]);
+
+        $domainRating = null;
+        $urlRating = null;
+
+        if ($drUrsample && !empty($drUrsample['backlinks'])) {
+            $domainRatings = collect($drUrsample['backlinks'])->map(fn($link) => $link['domain_rating_source'])->filter()->toArray();
+            $urlRatings = collect($drUrsample['backlinks'])->map(fn($link) => $link['url_rating_source'])->filter()->toArray();
+
+            // Use average of available ratings, or first available if no averages
+            if (!empty($domainRatings)) {
+                $domainRating = array_sum($domainRatings) / count($domainRatings);
+            }
+            if (!empty($urlRatings)) {
+                $urlRating = array_sum($urlRatings) / count($urlRatings);
+            }
+        }
+
         return [
-            // Основные метрики
-            'dr' => $metrics['domain_rating'] ?? null,
-            'ur' => $metrics['url_rating'] ?? null,
-            'backlinks_count' => $metrics['backlinks'] ?? null,
-            'referring_domains' => $metrics['referring_domains'] ?? null,
-            'traffic' => $metrics['traffic'] ?? null,
-            'traffic_value' => $metrics['traffic_value'] ?? null,
-            'organic_keywords' => $metrics['organic_keywords'] ?? null,
-            'organic_keywords_top3' => $metrics['organic_keywords_1_3'] ?? null,
-            'organic_keywords_top10' => $metrics['organic_keywords_1_10'] ?? null,
-            'impressions' => $metrics['impressions'] ?? null,
-            'ahrefs_rank' => $metrics['ahrefs_rank'] ?? null,
+            // Основные метрики - Ahrefs API returns different field names
+            'dr' => $domainRating, // Domain Rating from backlinks sample
+            'ur' => $urlRating, // URL Rating from backlinks sample
+            'backlinks_count' => null, // Not available in metrics endpoint
+            'referring_domains' => null, // Not available in metrics endpoint
+            'traffic' => ($metrics['org_traffic'] ?? null) !== null ? ($metrics['org_traffic'] * 10) : null, // Convert from units of 10
+            'traffic_value' => ($metrics['org_cost'] ?? null) !== null ? ($metrics['org_cost'] * 10) : null, // Convert from units of 10 to actual value in cents
+            'organic_keywords' => $metrics['org_keywords'] ?? null,
+            'organic_keywords_top3' => $metrics['org_keywords_1_3'] ?? null,
+            'organic_keywords_top10' => null, // Not directly available
+            'impressions' => null, // Not available in metrics endpoint
+            'ahrefs_rank' => null, // Not available in metrics endpoint
             // Метрики по ссылкам
             'do_follow_links' => $backlinksSummary['do_follow_links'] ?? null,
             'no_follow_links' => $backlinksSummary['no_follow_links'] ?? null,
@@ -236,8 +248,8 @@ class AhrefsService
     {
         $response = $this->request('/site-explorer/metrics', [
             'target' => 'ahrefs.com',
-            'limit' => 1,
             'date' => '2025-10-09', // As per user request: Ahrefs traffic as of 9.10.2025
+            'select' => 'domain_rating,url_rating,backlinks,traffic',
         ]);
 
         return !empty($response);
@@ -246,7 +258,7 @@ class AhrefsService
     /**
      * Выполнить запрос к API с rate limiting
      */
-    private function request(string $endpoint, array $params = []): ?array
+    public function request(string $endpoint, array $params = []): ?array
     {
         if (empty($this->apiKey)) {
             Log::error('Ahrefs API token not configured');
@@ -263,6 +275,8 @@ class AhrefsService
         if (!$this->sslVerification) {
             $http = $http->withoutVerifying();
         }
+
+        $params = $this->normalizeParams($params);
 
         $response = $http->get($this->baseUrl . $endpoint, $params);
 
@@ -288,6 +302,22 @@ class AhrefsService
         }
 
         return null;
+    }
+
+    /**
+     * Нормализовать параметры запроса перед отправкой в Ahrefs.
+     */
+    private function normalizeParams(array $params): array
+    {
+        foreach ($params as $key => $value) {
+            if (is_array($value)) {
+                $params[$key] = implode(',', array_map(static fn ($item) => (string) $item, $value));
+            } elseif (is_bool($value)) {
+                $params[$key] = $value ? '1' : '0';
+            }
+        }
+
+        return $params;
     }
 
     /**

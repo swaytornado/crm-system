@@ -88,7 +88,26 @@ class Domain extends Model
         if (!$this->relationLoaded('metrics')) {
             $this->load('metrics');
         }
-        return $this->metrics->first();
+
+        $latestMeaningfulMetric = $this->metrics->first(function (DomainMetric $metric) {
+            return $metric->dr !== null
+                || $metric->ur !== null
+                || $metric->traffic !== null
+                || $metric->traffic_value !== null
+                || $metric->organic_keywords !== null
+                || $metric->organic_keywords_top3 !== null
+                || $metric->organic_keywords_top10 !== null
+                || $metric->impressions !== null
+                || $metric->ahrefs_rank !== null
+                || ($metric->backlinks_count !== null && $metric->backlinks_count > 0)
+                || ($metric->referring_domains !== null && $metric->referring_domains > 0)
+                || ($metric->do_follow_links !== null && $metric->do_follow_links > 0)
+                || ($metric->no_follow_links !== null && $metric->no_follow_links > 0)
+                || ($metric->good_links !== null && $metric->good_links > 0)
+                || ($metric->toxic_links !== null && $metric->toxic_links > 0);
+        });
+
+        return $latestMeaningfulMetric ?? $this->metrics->first();
     }
 
     // Relations

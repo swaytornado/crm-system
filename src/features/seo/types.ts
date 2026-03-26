@@ -23,6 +23,7 @@ export interface Domain {
   ahrefs_last_error: string | null
   ahrefs_checked_at: string | null
   last_metric: DomainMetric | null
+  last_metric_date: string | null
   project: {
     id: number
     name: string

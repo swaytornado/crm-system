@@ -34,6 +34,7 @@ class DomainResource extends JsonResource
             'last_metric' => $this->whenNotNull($this->last_metric, function () {
                 return new DomainMetricResource($this->last_metric);
             }),
+            'last_metric_date' => $this->last_metric?->metric_date?->format('Y-m-d'),
 
             // Связи
             'project' => $this->whenLoaded('project', function () {

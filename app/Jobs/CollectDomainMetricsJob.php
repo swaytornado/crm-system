@@ -43,10 +43,10 @@ class CollectDomainMetricsJob implements ShouldQueue
         try {
             DB::transaction(function () use ($domain, $ahrefs) {
                 // 1. Собираем данные из Ahrefs
-                $ahrefsMetrics = $ahrefs->getDomainMetrics($domain->ahrefs_target ?? $domain->name);
+                $ahrefsData = $ahrefs->getFullDomainMetrics($domain->ahrefs_target ?? $domain->name);
                 $ahrefsLinks = $ahrefs->getBacklinksSummary($domain->ahrefs_target ?? $domain->name);
 
-                if (empty($ahrefsMetrics) && empty($ahrefsLinks)) {
+                if (empty($ahrefsData) && empty($ahrefsLinks)) {
                     Log::warning("No data received from Ahrefs for domain {$domain->name}");
                     $domain->ahrefs_last_error = 'No data received from Ahrefs API';
                     $domain->save();
@@ -65,6 +65,30 @@ class CollectDomainMetricsJob implements ShouldQueue
                     ->orderByDesc('metric_date')
                     ->first();
 
+                // Текущую запись за сегодня не перетираем пустыми значениями из частичного ответа API
+                $existingMetric = DomainMetric::where('domain_id', $domain->id)
+                    ->where('source', 'ahrefs')
+                    ->where('metric_date', today()->toDateString())
+                    ->first();
+
+                $metricPayload = [
+                    'dr' => $ahrefsData['dr'] ?? $existingMetric?->dr,
+                    'ur' => $ahrefsData['ur'] ?? $existingMetric?->ur,
+                    'backlinks_count' => $ahrefsData['backlinks_count'] ?? $ahrefsLinks['total_links'] ?? $existingMetric?->backlinks_count,
+                    'referring_domains' => $ahrefsData['referring_domains'] ?? $existingMetric?->referring_domains,
+                    'traffic' => $ahrefsData['traffic'] ?? $existingMetric?->traffic,
+                    'traffic_value' => $ahrefsData['traffic_value'] ?? $existingMetric?->traffic_value,
+                    'organic_keywords' => $ahrefsData['organic_keywords'] ?? $existingMetric?->organic_keywords,
+                    'organic_keywords_top3' => $ahrefsData['organic_keywords_top3'] ?? $existingMetric?->organic_keywords_top3,
+                    'organic_keywords_top10' => $ahrefsData['organic_keywords_top10'] ?? $existingMetric?->organic_keywords_top10,
+                    'do_follow_links' => array_key_exists('do_follow_links', $ahrefsLinks) ? $ahrefsLinks['do_follow_links'] : $existingMetric?->do_follow_links,
+                    'no_follow_links' => array_key_exists('no_follow_links', $ahrefsLinks) ? $ahrefsLinks['no_follow_links'] : $existingMetric?->no_follow_links,
+                    'toxic_links' => array_key_exists('toxic_links', $ahrefsLinks) ? $ahrefsLinks['toxic_links'] : $existingMetric?->toxic_links,
+                    'good_links' => array_key_exists('good_links', $ahrefsLinks) ? $ahrefsLinks['good_links'] : $existingMetric?->good_links,
+                    'impressions' => $ahrefsData['impressions'] ?? $existingMetric?->impressions,
+                    'ahrefs_rank' => $ahrefsData['ahrefs_rank'] ?? $existingMetric?->ahrefs_rank,
+                ];
+
                 // 3. Создаём или обновляем метрику за текущую дату
                 $metric = DomainMetric::updateOrCreate(
                     [
@@ -72,23 +96,7 @@ class CollectDomainMetricsJob implements ShouldQueue
                         'source' => 'ahrefs',
                         'metric_date' => today()->toDateString(),
                     ],
-                    [
-                        'dr' => $ahrefsMetrics['dr'] ?? null,
-                        'ur' => $ahrefsMetrics['ur'] ?? null,
-                        'backlinks_count' => $ahrefsMetrics['backlinks_count'] ?? $ahrefsLinks['total_links'] ?? null,
-                        'referring_domains' => $ahrefsMetrics['referring_domains'] ?? null,
-                        'traffic' => $ahrefsMetrics['traffic'] ?? null,
-                        'traffic_value' => $ahrefsMetrics['traffic_value'] ?? null,
-                        'organic_keywords' => $ahrefsMetrics['organic_keywords'] ?? null,
-                        'organic_keywords_top3' => $ahrefsMetrics['organic_keywords_top3'] ?? null,
-                        'organic_keywords_top10' => $ahrefsMetrics['organic_keywords_top10'] ?? null,
-                        'do_follow_links' => $ahrefsLinks['do_follow_links'] ?? 0,
-                        'no_follow_links' => $ahrefsLinks['no_follow_links'] ?? 0,
-                        'toxic_links' => $ahrefsLinks['toxic_links'] ?? 0,
-                        'good_links' => $ahrefsLinks['good_links'] ?? 0,
-                        'impressions' => $ahrefsMetrics['impressions'] ?? null,
-                        'ahrefs_rank' => $ahrefsMetrics['ahrefs_rank'] ?? null,
-                    ]
+                    $metricPayload
                 );
 
                 // 4. Вычисляем дельты
@@ -97,6 +105,7 @@ class CollectDomainMetricsJob implements ShouldQueue
 
                 Log::info("Metrics collected for domain {$domain->name}", [
                     'dr' => $metric->dr,
+                    'ur' => $metric->ur,
                     'traffic' => $metric->traffic,
                     'backlinks' => $metric->backlinks_count,
                 ]);

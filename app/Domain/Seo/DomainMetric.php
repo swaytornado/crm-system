@@ -35,6 +35,7 @@ class DomainMetric extends Model
         'ur_delta',
         'traffic_delta',
         'backlinks_delta',
+        'backlinks_count_delta', // Добавлено поле для соответствия calculateDeltas()
         'organic_keywords_delta',
         'do_follow_links_delta',
         'no_follow_links_delta',

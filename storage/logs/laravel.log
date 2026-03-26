@@ -1,0 +1,956 @@
+[2026-03-26 10:29:29] local.INFO: Starting metrics collection for 77 domains  
+[2026-03-26 10:29:29] local.INFO: Metrics collection jobs dispatched for 77 domains  
+[2026-03-26 10:29:29] local.INFO: Collecting metrics for domain bretfranks.com  
+[2026-03-26 10:29:33] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"bretfranks.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:33] local.INFO: Metrics collected for domain bretfranks.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:33] local.INFO: Collecting metrics for domain 3dpaintdesign.com  
+[2026-03-26 10:29:36] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"3dpaintdesign.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:36] local.INFO: Metrics collected for domain 3dpaintdesign.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:36] local.INFO: Collecting metrics for domain carsonnm.org  
+[2026-03-26 10:29:40] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"carsonnm.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:40] local.INFO: Metrics collected for domain carsonnm.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:40] local.INFO: Collecting metrics for domain woulfwarehouse.com  
+[2026-03-26 10:29:42] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"woulfwarehouse.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:42] local.INFO: Metrics collected for domain woulfwarehouse.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:42] local.INFO: Collecting metrics for domain robertkipniss.net  
+[2026-03-26 10:29:45] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"robertkipniss.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:45] local.INFO: Metrics collected for domain robertkipniss.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:45] local.INFO: Collecting metrics for domain comfortinnclemsonsc.com  
+[2026-03-26 10:29:48] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"comfortinnclemsonsc.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:48] local.INFO: Metrics collected for domain comfortinnclemsonsc.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:48] local.INFO: Collecting metrics for domain firstmile-fitness.com  
+[2026-03-26 10:29:51] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"firstmile-fitness.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:51] local.INFO: Metrics collected for domain firstmile-fitness.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:51] local.INFO: Collecting metrics for domain jamieandtheguardedheart.com  
+[2026-03-26 10:29:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"jamieandtheguardedheart.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:55] local.INFO: Metrics collected for domain jamieandtheguardedheart.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:55] local.INFO: Collecting metrics for domain genesistreeoflife.com  
+[2026-03-26 10:29:58] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"genesistreeoflife.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:29:58] local.INFO: Metrics collected for domain genesistreeoflife.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:29:58] local.INFO: Collecting metrics for domain levapparel.com  
+[2026-03-26 10:30:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"levapparel.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:01] local.INFO: Metrics collected for domain levapparel.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:02] local.INFO: Collecting metrics for domain djavisic.com  
+[2026-03-26 10:30:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"djavisic.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:05] local.INFO: Metrics collected for domain djavisic.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:05] local.INFO: Collecting metrics for domain pinnacleflying.com  
+[2026-03-26 10:30:08] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"pinnacleflying.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:08] local.INFO: Metrics collected for domain pinnacleflying.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:08] local.INFO: Collecting metrics for domain ajebuilding.com  
+[2026-03-26 10:30:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"ajebuilding.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:11] local.INFO: Metrics collected for domain ajebuilding.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:11] local.INFO: Collecting metrics for domain andersonpartyrental.com  
+[2026-03-26 10:30:14] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"andersonpartyrental.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:14] local.INFO: Metrics collected for domain andersonpartyrental.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:14] local.INFO: Collecting metrics for domain logodezigners.com  
+[2026-03-26 10:30:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"logodezigners.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:18] local.INFO: Metrics collected for domain logodezigners.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:18] local.INFO: Collecting metrics for domain wallysspot.com  
+[2026-03-26 10:30:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"wallysspot.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:20] local.INFO: Metrics collected for domain wallysspot.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:20] local.INFO: Collecting metrics for domain joinourvillage.org  
+[2026-03-26 10:30:24] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"joinourvillage.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:24] local.INFO: Metrics collected for domain joinourvillage.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:25] local.INFO: Collecting metrics for domain operationsafeharborukraine.com  
+[2026-03-26 10:30:28] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"operationsafeharborukraine.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:28] local.INFO: Metrics collected for domain operationsafeharborukraine.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:28] local.INFO: Collecting metrics for domain atelierallday.com  
+[2026-03-26 10:30:31] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"atelierallday.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:31] local.INFO: Metrics collected for domain atelierallday.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:31] local.INFO: Collecting metrics for domain chriscastino.com  
+[2026-03-26 10:30:34] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"chriscastino.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:34] local.INFO: Metrics collected for domain chriscastino.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:34] local.INFO: Collecting metrics for domain nexthomeonthecoast.com  
+[2026-03-26 10:30:38] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"nexthomeonthecoast.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:38] local.INFO: Metrics collected for domain nexthomeonthecoast.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:38] local.INFO: Collecting metrics for domain thegoodwillgal.com  
+[2026-03-26 10:30:42] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thegoodwillgal.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:42] local.INFO: Metrics collected for domain thegoodwillgal.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:42] local.INFO: Collecting metrics for domain bestexteriors.net  
+[2026-03-26 10:30:45] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"bestexteriors.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:45] local.INFO: Metrics collected for domain bestexteriors.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:45] local.INFO: Collecting metrics for domain babycomfycare.com  
+[2026-03-26 10:30:48] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"babycomfycare.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:48] local.INFO: Metrics collected for domain babycomfycare.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:48] local.INFO: Collecting metrics for domain theamistadproject.org  
+[2026-03-26 10:30:53] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"theamistadproject.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:53] local.INFO: Metrics collected for domain theamistadproject.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:53] local.INFO: Collecting metrics for domain couturebytessbridal.com  
+[2026-03-26 10:30:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"couturebytessbridal.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:30:57] local.INFO: Metrics collected for domain couturebytessbridal.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:30:57] local.INFO: Collecting metrics for domain workerssummit.com  
+[2026-03-26 10:31:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"workerssummit.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:01] local.INFO: Metrics collected for domain workerssummit.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:01] local.INFO: Collecting metrics for domain davidgoliathmovie.com  
+[2026-03-26 10:31:03] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"davidgoliathmovie.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:03] local.INFO: Metrics collected for domain davidgoliathmovie.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:03] local.INFO: Collecting metrics for domain gooodfrickinchicken.com  
+[2026-03-26 10:31:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gooodfrickinchicken.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:05] local.INFO: Metrics collected for domain gooodfrickinchicken.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:06] local.INFO: Collecting metrics for domain australis-energy.com  
+[2026-03-26 10:31:09] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"australis-energy.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:09] local.INFO: Metrics collected for domain australis-energy.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:09] local.INFO: Collecting metrics for domain goldieslive.com  
+[2026-03-26 10:31:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"goldieslive.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:12] local.INFO: Metrics collected for domain goldieslive.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:12] local.INFO: Collecting metrics for domain emmmow.com  
+[2026-03-26 10:31:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"emmmow.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:15] local.INFO: Metrics collected for domain emmmow.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:15] local.INFO: Collecting metrics for domain downeasthomeblog.com  
+[2026-03-26 10:31:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"downeasthomeblog.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:18] local.INFO: Metrics collected for domain downeasthomeblog.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:18] local.INFO: Collecting metrics for domain stillnomore.org  
+[2026-03-26 10:31:22] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"stillnomore.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:22] local.INFO: Metrics collected for domain stillnomore.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:22] local.INFO: Collecting metrics for domain thecalebconleyfoundation.com  
+[2026-03-26 10:31:26] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thecalebconleyfoundation.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:26] local.INFO: Metrics collected for domain thecalebconleyfoundation.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:26] local.INFO: Collecting metrics for domain barrosofit.com  
+[2026-03-26 10:31:40] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"barrosofit.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:40] local.INFO: Metrics collected for domain barrosofit.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:40] local.INFO: Collecting metrics for domain theleitherco.com  
+[2026-03-26 10:31:47] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"theleitherco.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:47] local.INFO: Metrics collected for domain theleitherco.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:47] local.INFO: Collecting metrics for domain recluse-audio.com  
+[2026-03-26 10:31:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"recluse-audio.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:31:55] local.INFO: Metrics collected for domain recluse-audio.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:31:55] local.INFO: Collecting metrics for domain tribemineblog.com  
+[2026-03-26 10:32:02] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"tribemineblog.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:02] local.INFO: Metrics collected for domain tribemineblog.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:02] local.INFO: Collecting metrics for domain baltimorenace.net  
+[2026-03-26 10:32:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"baltimorenace.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:05] local.INFO: Metrics collected for domain baltimorenace.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:05] local.INFO: Collecting metrics for domain berrycreekca.org  
+[2026-03-26 10:32:08] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"berrycreekca.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:08] local.INFO: Metrics collected for domain berrycreekca.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:08] local.INFO: Collecting metrics for domain zepyure.com  
+[2026-03-26 10:32:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"zepyure.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:12] local.INFO: Metrics collected for domain zepyure.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:12] local.INFO: Collecting metrics for domain feleciakillings.org  
+[2026-03-26 10:32:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"feleciakillings.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:15] local.INFO: Metrics collected for domain feleciakillings.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:15] local.INFO: Collecting metrics for domain frostpopsicles.com  
+[2026-03-26 10:32:17] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"frostpopsicles.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:17] local.INFO: Metrics collected for domain frostpopsicles.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:17] local.INFO: Collecting metrics for domain frogmanfestival.com  
+[2026-03-26 10:32:19] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"frogmanfestival.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:19] local.INFO: Metrics collected for domain frogmanfestival.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:19] local.INFO: Collecting metrics for domain vbeggs.com  
+[2026-03-26 10:32:23] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"vbeggs.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:23] local.INFO: Metrics collected for domain vbeggs.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:23] local.INFO: Collecting metrics for domain gabrielbyrneonbroadway.com  
+[2026-03-26 10:32:25] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gabrielbyrneonbroadway.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:25] local.INFO: Metrics collected for domain gabrielbyrneonbroadway.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:26] local.INFO: Collecting metrics for domain cleanairhealthycommunities.org  
+[2026-03-26 10:32:29] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"cleanairhealthycommunities.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:29] local.INFO: Metrics collected for domain cleanairhealthycommunities.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:29] local.INFO: Collecting metrics for domain laurensandler.com  
+[2026-03-26 10:32:31] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"laurensandler.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:31] local.INFO: Metrics collected for domain laurensandler.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:31] local.INFO: Collecting metrics for domain baddaysabroad.com  
+[2026-03-26 10:32:34] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"baddaysabroad.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:34] local.INFO: Metrics collected for domain baddaysabroad.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:34] local.INFO: Collecting metrics for domain 2221yonge.com  
+[2026-03-26 10:32:38] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"2221yonge.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:38] local.INFO: Metrics collected for domain 2221yonge.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:38] local.INFO: Collecting metrics for domain kathyklein.org  
+[2026-03-26 10:32:42] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"kathyklein.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:42] local.INFO: Metrics collected for domain kathyklein.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:42] local.INFO: Collecting metrics for domain lupinlodgeoflosgatos.com  
+[2026-03-26 10:32:45] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"lupinlodgeoflosgatos.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:45] local.INFO: Metrics collected for domain lupinlodgeoflosgatos.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:45] local.INFO: Collecting metrics for domain valentineperformance.com  
+[2026-03-26 10:32:48] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"valentineperformance.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:48] local.INFO: Metrics collected for domain valentineperformance.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:48] local.INFO: Collecting metrics for domain adustingofsugar.com  
+[2026-03-26 10:32:50] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"adustingofsugar.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:50] local.INFO: Metrics collected for domain adustingofsugar.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:50] local.INFO: Collecting metrics for domain wheatinthebarley.com  
+[2026-03-26 10:32:53] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"wheatinthebarley.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:53] local.INFO: Metrics collected for domain wheatinthebarley.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:54] local.INFO: Collecting metrics for domain gilderbloom.org  
+[2026-03-26 10:32:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gilderbloom.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:57] local.INFO: Metrics collected for domain gilderbloom.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:32:57] local.INFO: Collecting metrics for domain villapennisi.com  
+[2026-03-26 10:32:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"villapennisi.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:32:59] local.INFO: Metrics collected for domain villapennisi.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:00] local.INFO: Collecting metrics for domain spotlightonspeaking.com  
+[2026-03-26 10:33:02] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"spotlightonspeaking.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:02] local.INFO: Metrics collected for domain spotlightonspeaking.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:03] local.INFO: Collecting metrics for domain treasurecoastribswingsfestival.com  
+[2026-03-26 10:33:06] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"treasurecoastribswingsfestival.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:06] local.INFO: Metrics collected for domain treasurecoastribswingsfestival.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:06] local.INFO: Collecting metrics for domain amazingjewishbooks.com  
+[2026-03-26 10:33:09] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"amazingjewishbooks.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:09] local.INFO: Metrics collected for domain amazingjewishbooks.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:09] local.INFO: Collecting metrics for domain loavesandfishesnewmilford.org  
+[2026-03-26 10:33:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"loavesandfishesnewmilford.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:12] local.INFO: Metrics collected for domain loavesandfishesnewmilford.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:12] local.INFO: Collecting metrics for domain time2liveabundantly.com  
+[2026-03-26 10:33:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"time2liveabundantly.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:15] local.INFO: Metrics collected for domain time2liveabundantly.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:15] local.INFO: Collecting metrics for domain goofballsk8boards.com  
+[2026-03-26 10:33:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"goofballsk8boards.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:18] local.INFO: Metrics collected for domain goofballsk8boards.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:19] local.INFO: Collecting metrics for domain thesustaineryindy.com  
+[2026-03-26 10:33:22] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thesustaineryindy.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:22] local.INFO: Metrics collected for domain thesustaineryindy.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:23] local.INFO: Collecting metrics for domain poncefoundation.com  
+[2026-03-26 10:33:27] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"poncefoundation.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:27] local.INFO: Metrics collected for domain poncefoundation.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:28] local.INFO: Collecting metrics for domain friendsbpl.org  
+[2026-03-26 10:33:31] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"friendsbpl.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:31] local.INFO: Metrics collected for domain friendsbpl.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:32] local.INFO: Collecting metrics for domain calgarykos.com  
+[2026-03-26 10:33:35] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"calgarykos.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:35] local.INFO: Metrics collected for domain calgarykos.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:35] local.INFO: Collecting metrics for domain amishfurnishings.com  
+[2026-03-26 10:33:38] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"amishfurnishings.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:38] local.INFO: Metrics collected for domain amishfurnishings.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:38] local.INFO: Collecting metrics for domain asmoothsea.com  
+[2026-03-26 10:33:42] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"asmoothsea.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:42] local.INFO: Metrics collected for domain asmoothsea.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:42] local.INFO: Collecting metrics for domain werunllc.com  
+[2026-03-26 10:33:45] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"werunllc.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:45] local.INFO: Metrics collected for domain werunllc.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:46] local.INFO: Collecting metrics for domain hercandlecompany.com  
+[2026-03-26 10:33:50] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:50] local.INFO: Metrics collected for domain hercandlecompany.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:51] local.INFO: Collecting metrics for domain total-biome.com  
+[2026-03-26 10:33:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"total-biome.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:33:57] local.INFO: Metrics collected for domain total-biome.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:33:57] local.INFO: Collecting metrics for domain tri-countylodging.com  
+[2026-03-26 10:34:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"tri-countylodging.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:34:01] local.INFO: Metrics collected for domain tri-countylodging.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:34:01] local.INFO: Collecting metrics for domain denfeldalumni.com  
+[2026-03-26 10:34:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"denfeldalumni.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:34:05] local.INFO: Metrics collected for domain denfeldalumni.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:34:05] local.INFO: Collecting metrics for domain oh-eco.com  
+[2026-03-26 10:34:09] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"oh-eco.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:34:09] local.INFO: Metrics collected for domain oh-eco.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 10:34:09] local.INFO: Collecting metrics for domain local-moving-company.com  
+[2026-03-26 10:34:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"local-moving-company.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 10:34:12] local.INFO: Metrics collected for domain local-moving-company.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 12:49:49] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"google.com","mode":"subdomains","limit":10},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 13:00:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"google.com","mode":"subdomains","limit":5},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 13:01:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"google.com","mode":"subdomains","limit":100},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 13:07:52] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"google.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:02:19] local.INFO: Collecting metrics for domain oh-eco.com  
+[2026-03-26 16:02:21] local.INFO: Metrics collected for domain oh-eco.com {"dr":49.6,"ur":4.633333333333333,"traffic":0,"backlinks":25} 
+[2026-03-26 16:04:46] local.INFO: Collecting metrics for domain local-moving-company.com  
+[2026-03-26 16:04:49] local.INFO: Metrics collected for domain local-moving-company.com {"dr":15.13,"ur":4.5,"traffic":0,"backlinks":25} 
+[2026-03-26 16:20:49] local.INFO: Collecting metrics for domain hercandlecompany.com  
+[2026-03-26 16:20:49] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"hercandlecompany.com","mode":"subdomains","date":"2026-03-26","select":"domain_rating,url_rating,backlinks,referring_domains,traffic,traffic_value,organic_keywords,organic_keywords_1_3,organic_keywords_1_10,impressions,ahrefs_rank"},"status":429,"body":"{“success”:false,“errors”:[{“code”:10029,“message”:“Rate limit exceeded”}],“messages”:[],“result”:null}"} 
+[2026-03-26 16:20:49] local.WARNING: Ahrefs API rate limit exceeded, waiting...  
+[2026-03-26 16:20:54] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"hercandlecompany.com","mode":"subdomains","date":"2026-03-26","select":"domain_rating,url_rating,backlinks,referring_domains,traffic,traffic_value,organic_keywords,organic_keywords_1_3,organic_keywords_1_10,impressions,ahrefs_rank"},"status":429,"body":"{“success”:false,“errors”:[{“code”:10029,“message”:“Rate limit exceeded”}],“messages”:[],“result”:null}"} 
+[2026-03-26 16:20:54] local.WARNING: Ahrefs API rate limit exceeded, waiting...  
+[2026-03-26 16:21:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":"is_dofollow,domain_rating_source,url_rating_source"},"status":429,"body":"{“success”:false,“errors”:[{“code”:10029,“message”:“Rate limit exceeded”}],“messages”:[],“result”:null}"} 
+[2026-03-26 16:21:00] local.WARNING: Ahrefs API rate limit exceeded, waiting...  
+[2026-03-26 16:21:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":"is_dofollow,domain_rating_source,url_rating_source"},"status":429,"body":"{“success”:false,“errors”:[{“code”:10029,“message”:“Rate limit exceeded”}],“messages”:[],“result”:null}"} 
+[2026-03-26 16:21:05] local.WARNING: Ahrefs API rate limit exceeded, waiting...  
+[2026-03-26 16:21:10] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":"is_dofollow,domain_rating_source,url_rating_source"},"status":429,"body":"{“success”:false,“errors”:[{“code”:10029,“message”:“Rate limit exceeded”}],“messages”:[],“result”:null}"} 
+[2026-03-26 16:21:10] local.WARNING: Ahrefs API rate limit exceeded, waiting...  
+[2026-03-26 16:21:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":"is_dofollow,domain_rating_source,url_rating_source"},"status":429,"body":"{“success”:false,“errors”:[{“code”:10029,“message”:“Rate limit exceeded”}],“messages”:[],“result”:null}"} 
+[2026-03-26 16:21:15] local.WARNING: Ahrefs API rate limit exceeded, waiting...  
+[2026-03-26 16:21:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":"is_dofollow,domain_rating_source,url_rating_source"},"status":429,"body":"{“success”:false,“errors”:[{“code”:10029,“message”:“Rate limit exceeded”}],“messages”:[],“result”:null}"} 
+[2026-03-26 16:21:20] local.WARNING: Ahrefs API rate limit exceeded, waiting...  
+[2026-03-26 16:21:25] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":"is_dofollow,domain_rating_source,url_rating_source"},"status":429,"body":"{“success”:false,“errors”:[{“code”:10029,“message”:“Rate limit exceeded”}],“messages”:[],“result”:null}"} 
+[2026-03-26 16:21:25] local.WARNING: Ahrefs API rate limit exceeded, waiting...  
+[2026-03-26 16:21:32] local.INFO: Metrics collected for domain hercandlecompany.com {"dr":88.0,"ur":18.7,"traffic":0,"backlinks":25} 
+[2026-03-26 16:49:40] local.INFO: Starting metrics collection for 77 domains  
+[2026-03-26 16:49:41] local.INFO: Metrics collection jobs dispatched for 77 domains  
+[2026-03-26 16:49:41] local.INFO: Collecting metrics for domain carsonnm.org  
+[2026-03-26 16:49:42] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"carsonnm.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:42] local.INFO: Metrics collected for domain carsonnm.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:42] local.INFO: Collecting metrics for domain stillnomore.org  
+[2026-03-26 16:49:42] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"stillnomore.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:43] local.INFO: Metrics collected for domain stillnomore.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:43] local.INFO: Collecting metrics for domain emmmow.com  
+[2026-03-26 16:49:43] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"emmmow.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:43] local.INFO: Metrics collected for domain emmmow.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:43] local.INFO: Collecting metrics for domain calgarykos.com  
+[2026-03-26 16:49:44] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"calgarykos.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:44] local.INFO: Metrics collected for domain calgarykos.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:44] local.INFO: Collecting metrics for domain australis-energy.com  
+[2026-03-26 16:49:45] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"australis-energy.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:45] local.INFO: Metrics collected for domain australis-energy.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:45] local.INFO: Collecting metrics for domain adustingofsugar.com  
+[2026-03-26 16:49:46] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"adustingofsugar.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:46] local.INFO: Metrics collected for domain adustingofsugar.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:46] local.INFO: Collecting metrics for domain robertkipniss.net  
+[2026-03-26 16:49:47] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"robertkipniss.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:47] local.INFO: Metrics collected for domain robertkipniss.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:48] local.INFO: Collecting metrics for domain genesistreeoflife.com  
+[2026-03-26 16:49:48] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"genesistreeoflife.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:48] local.INFO: Metrics collected for domain genesistreeoflife.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:48] local.INFO: Collecting metrics for domain comfortinnclemsonsc.com  
+[2026-03-26 16:49:49] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"comfortinnclemsonsc.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:49] local.INFO: Metrics collected for domain comfortinnclemsonsc.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:49] local.INFO: Collecting metrics for domain andersonpartyrental.com  
+[2026-03-26 16:49:50] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"andersonpartyrental.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:50] local.INFO: Metrics collected for domain andersonpartyrental.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:50] local.INFO: Collecting metrics for domain logodezigners.com  
+[2026-03-26 16:49:51] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"logodezigners.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:51] local.INFO: Metrics collected for domain logodezigners.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:51] local.INFO: Collecting metrics for domain operationsafeharborukraine.com  
+[2026-03-26 16:49:52] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"operationsafeharborukraine.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:52] local.INFO: Metrics collected for domain operationsafeharborukraine.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:52] local.INFO: Collecting metrics for domain chriscastino.com  
+[2026-03-26 16:49:53] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"chriscastino.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:53] local.INFO: Metrics collected for domain chriscastino.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:53] local.INFO: Collecting metrics for domain thegoodwillgal.com  
+[2026-03-26 16:49:54] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thegoodwillgal.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:54] local.INFO: Metrics collected for domain thegoodwillgal.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:54] local.INFO: Collecting metrics for domain jamieandtheguardedheart.com  
+[2026-03-26 16:49:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"jamieandtheguardedheart.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:55] local.INFO: Metrics collected for domain jamieandtheguardedheart.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:55] local.INFO: Collecting metrics for domain joinourvillage.org  
+[2026-03-26 16:49:56] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"joinourvillage.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:56] local.INFO: Metrics collected for domain joinourvillage.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:56] local.INFO: Collecting metrics for domain bestexteriors.net  
+[2026-03-26 16:49:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"bestexteriors.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:57] local.INFO: Metrics collected for domain bestexteriors.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:57] local.INFO: Collecting metrics for domain woulfwarehouse.com  
+[2026-03-26 16:49:58] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"woulfwarehouse.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:58] local.INFO: Metrics collected for domain woulfwarehouse.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:58] local.INFO: Collecting metrics for domain 3dpaintdesign.com  
+[2026-03-26 16:49:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"3dpaintdesign.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:49:59] local.INFO: Metrics collected for domain 3dpaintdesign.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:49:59] local.INFO: Collecting metrics for domain couturebytessbridal.com  
+[2026-03-26 16:50:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"couturebytessbridal.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:00] local.INFO: Metrics collected for domain couturebytessbridal.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:00] local.INFO: Collecting metrics for domain davidgoliathmovie.com  
+[2026-03-26 16:50:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"davidgoliathmovie.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:00] local.INFO: Metrics collected for domain davidgoliathmovie.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:01] local.INFO: Collecting metrics for domain goldieslive.com  
+[2026-03-26 16:50:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"goldieslive.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:02] local.INFO: Metrics collected for domain goldieslive.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:02] local.INFO: Collecting metrics for domain djavisic.com  
+[2026-03-26 16:50:03] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"djavisic.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:03] local.INFO: Metrics collected for domain djavisic.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:03] local.INFO: Collecting metrics for domain levapparel.com  
+[2026-03-26 16:50:04] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"levapparel.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:04] local.INFO: Metrics collected for domain levapparel.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:04] local.INFO: Collecting metrics for domain pinnacleflying.com  
+[2026-03-26 16:50:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"pinnacleflying.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:05] local.INFO: Metrics collected for domain pinnacleflying.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:05] local.INFO: Collecting metrics for domain wallysspot.com  
+[2026-03-26 16:50:06] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"wallysspot.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:06] local.INFO: Metrics collected for domain wallysspot.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:06] local.INFO: Collecting metrics for domain firstmile-fitness.com  
+[2026-03-26 16:50:07] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"firstmile-fitness.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:07] local.INFO: Metrics collected for domain firstmile-fitness.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:08] local.INFO: Collecting metrics for domain ajebuilding.com  
+[2026-03-26 16:50:09] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"ajebuilding.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:09] local.INFO: Metrics collected for domain ajebuilding.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:09] local.INFO: Collecting metrics for domain bretfranks.com  
+[2026-03-26 16:50:10] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"bretfranks.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:10] local.INFO: Metrics collected for domain bretfranks.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:10] local.INFO: Collecting metrics for domain atelierallday.com  
+[2026-03-26 16:50:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"atelierallday.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:11] local.INFO: Metrics collected for domain atelierallday.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:11] local.INFO: Collecting metrics for domain nexthomeonthecoast.com  
+[2026-03-26 16:50:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"nexthomeonthecoast.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:11] local.INFO: Metrics collected for domain nexthomeonthecoast.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:11] local.INFO: Collecting metrics for domain babycomfycare.com  
+[2026-03-26 16:50:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"babycomfycare.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:12] local.INFO: Metrics collected for domain babycomfycare.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:12] local.INFO: Collecting metrics for domain theamistadproject.org  
+[2026-03-26 16:50:13] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"theamistadproject.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:13] local.INFO: Metrics collected for domain theamistadproject.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:13] local.INFO: Collecting metrics for domain workerssummit.com  
+[2026-03-26 16:50:14] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"workerssummit.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:14] local.INFO: Metrics collected for domain workerssummit.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:14] local.INFO: Collecting metrics for domain gooodfrickinchicken.com  
+[2026-03-26 16:50:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gooodfrickinchicken.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:15] local.INFO: Metrics collected for domain gooodfrickinchicken.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:15] local.INFO: Collecting metrics for domain downeasthomeblog.com  
+[2026-03-26 16:50:16] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"downeasthomeblog.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:16] local.INFO: Metrics collected for domain downeasthomeblog.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:16] local.INFO: Collecting metrics for domain thecalebconleyfoundation.com  
+[2026-03-26 16:50:17] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thecalebconleyfoundation.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:17] local.INFO: Metrics collected for domain thecalebconleyfoundation.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:17] local.INFO: Collecting metrics for domain barrosofit.com  
+[2026-03-26 16:50:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"barrosofit.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:18] local.INFO: Metrics collected for domain barrosofit.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:18] local.INFO: Collecting metrics for domain theleitherco.com  
+[2026-03-26 16:50:19] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"theleitherco.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:19] local.INFO: Metrics collected for domain theleitherco.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:19] local.INFO: Collecting metrics for domain recluse-audio.com  
+[2026-03-26 16:50:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"recluse-audio.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:20] local.INFO: Metrics collected for domain recluse-audio.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:20] local.INFO: Collecting metrics for domain tribemineblog.com  
+[2026-03-26 16:50:21] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"tribemineblog.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:21] local.INFO: Metrics collected for domain tribemineblog.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:21] local.INFO: Collecting metrics for domain baltimorenace.net  
+[2026-03-26 16:50:22] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"baltimorenace.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:22] local.INFO: Metrics collected for domain baltimorenace.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:22] local.INFO: Collecting metrics for domain berrycreekca.org  
+[2026-03-26 16:50:23] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"berrycreekca.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:23] local.INFO: Metrics collected for domain berrycreekca.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:23] local.INFO: Collecting metrics for domain zepyure.com  
+[2026-03-26 16:50:24] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"zepyure.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:24] local.INFO: Metrics collected for domain zepyure.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:24] local.INFO: Collecting metrics for domain feleciakillings.org  
+[2026-03-26 16:50:25] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"feleciakillings.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:25] local.INFO: Metrics collected for domain feleciakillings.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:25] local.INFO: Collecting metrics for domain frostpopsicles.com  
+[2026-03-26 16:50:27] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"frostpopsicles.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:27] local.INFO: Metrics collected for domain frostpopsicles.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:27] local.INFO: Collecting metrics for domain frogmanfestival.com  
+[2026-03-26 16:50:27] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"frogmanfestival.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:27] local.INFO: Metrics collected for domain frogmanfestival.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:27] local.INFO: Collecting metrics for domain vbeggs.com  
+[2026-03-26 16:50:28] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"vbeggs.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:29] local.INFO: Metrics collected for domain vbeggs.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:29] local.INFO: Collecting metrics for domain gabrielbyrneonbroadway.com  
+[2026-03-26 16:50:29] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gabrielbyrneonbroadway.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:29] local.INFO: Metrics collected for domain gabrielbyrneonbroadway.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:29] local.INFO: Collecting metrics for domain cleanairhealthycommunities.org  
+[2026-03-26 16:50:30] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"cleanairhealthycommunities.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:30] local.INFO: Metrics collected for domain cleanairhealthycommunities.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:30] local.INFO: Collecting metrics for domain laurensandler.com  
+[2026-03-26 16:50:31] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"laurensandler.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:31] local.INFO: Metrics collected for domain laurensandler.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:31] local.INFO: Collecting metrics for domain baddaysabroad.com  
+[2026-03-26 16:50:32] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"baddaysabroad.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:32] local.INFO: Metrics collected for domain baddaysabroad.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:32] local.INFO: Collecting metrics for domain 2221yonge.com  
+[2026-03-26 16:50:33] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"2221yonge.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:33] local.INFO: Metrics collected for domain 2221yonge.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:33] local.INFO: Collecting metrics for domain kathyklein.org  
+[2026-03-26 16:50:34] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"kathyklein.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:34] local.INFO: Metrics collected for domain kathyklein.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:34] local.INFO: Collecting metrics for domain lupinlodgeoflosgatos.com  
+[2026-03-26 16:50:35] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"lupinlodgeoflosgatos.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:35] local.INFO: Metrics collected for domain lupinlodgeoflosgatos.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:35] local.INFO: Collecting metrics for domain valentineperformance.com  
+[2026-03-26 16:50:36] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"valentineperformance.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:36] local.INFO: Metrics collected for domain valentineperformance.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:36] local.INFO: Collecting metrics for domain wheatinthebarley.com  
+[2026-03-26 16:50:37] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"wheatinthebarley.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:37] local.INFO: Metrics collected for domain wheatinthebarley.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:37] local.INFO: Collecting metrics for domain gilderbloom.org  
+[2026-03-26 16:50:39] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gilderbloom.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:39] local.INFO: Metrics collected for domain gilderbloom.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:39] local.INFO: Collecting metrics for domain villapennisi.com  
+[2026-03-26 16:50:40] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"villapennisi.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:40] local.INFO: Metrics collected for domain villapennisi.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:40] local.INFO: Collecting metrics for domain spotlightonspeaking.com  
+[2026-03-26 16:50:40] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"spotlightonspeaking.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:40] local.INFO: Metrics collected for domain spotlightonspeaking.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:40] local.INFO: Collecting metrics for domain treasurecoastribswingsfestival.com  
+[2026-03-26 16:50:42] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"treasurecoastribswingsfestival.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:42] local.INFO: Metrics collected for domain treasurecoastribswingsfestival.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:42] local.INFO: Collecting metrics for domain amazingjewishbooks.com  
+[2026-03-26 16:50:43] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"amazingjewishbooks.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:43] local.INFO: Metrics collected for domain amazingjewishbooks.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:43] local.INFO: Collecting metrics for domain loavesandfishesnewmilford.org  
+[2026-03-26 16:50:44] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"loavesandfishesnewmilford.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:44] local.INFO: Metrics collected for domain loavesandfishesnewmilford.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:44] local.INFO: Collecting metrics for domain time2liveabundantly.com  
+[2026-03-26 16:50:45] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"time2liveabundantly.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:45] local.INFO: Metrics collected for domain time2liveabundantly.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:45] local.INFO: Collecting metrics for domain goofballsk8boards.com  
+[2026-03-26 16:50:46] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"goofballsk8boards.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:46] local.INFO: Metrics collected for domain goofballsk8boards.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:46] local.INFO: Collecting metrics for domain thesustaineryindy.com  
+[2026-03-26 16:50:47] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thesustaineryindy.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:47] local.INFO: Metrics collected for domain thesustaineryindy.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:47] local.INFO: Collecting metrics for domain poncefoundation.com  
+[2026-03-26 16:50:48] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"poncefoundation.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:48] local.INFO: Metrics collected for domain poncefoundation.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:48] local.INFO: Collecting metrics for domain friendsbpl.org  
+[2026-03-26 16:50:49] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"friendsbpl.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:49] local.INFO: Metrics collected for domain friendsbpl.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:50] local.INFO: Collecting metrics for domain amishfurnishings.com  
+[2026-03-26 16:50:51] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"amishfurnishings.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:51] local.INFO: Metrics collected for domain amishfurnishings.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:51] local.INFO: Collecting metrics for domain asmoothsea.com  
+[2026-03-26 16:50:52] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"asmoothsea.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:52] local.INFO: Metrics collected for domain asmoothsea.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:52] local.INFO: Collecting metrics for domain werunllc.com  
+[2026-03-26 16:50:53] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"werunllc.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:53] local.INFO: Metrics collected for domain werunllc.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:53] local.INFO: Collecting metrics for domain hercandlecompany.com  
+[2026-03-26 16:50:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:55] local.INFO: Metrics collected for domain hercandlecompany.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:55] local.INFO: Collecting metrics for domain total-biome.com  
+[2026-03-26 16:50:56] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"total-biome.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:56] local.INFO: Metrics collected for domain total-biome.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:56] local.INFO: Collecting metrics for domain tri-countylodging.com  
+[2026-03-26 16:50:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"tri-countylodging.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:57] local.INFO: Metrics collected for domain tri-countylodging.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:57] local.INFO: Collecting metrics for domain denfeldalumni.com  
+[2026-03-26 16:50:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"denfeldalumni.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:50:59] local.INFO: Metrics collected for domain denfeldalumni.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:50:59] local.INFO: Collecting metrics for domain oh-eco.com  
+[2026-03-26 16:51:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"oh-eco.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:51:00] local.INFO: Metrics collected for domain oh-eco.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 16:51:00] local.INFO: Collecting metrics for domain local-moving-company.com  
+[2026-03-26 16:51:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"local-moving-company.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 16:51:01] local.INFO: Metrics collected for domain local-moving-company.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:45] local.INFO: Starting metrics collection for 77 domains  
+[2026-03-26 21:56:45] local.INFO: Metrics collection jobs dispatched for 77 domains  
+[2026-03-26 21:56:46] local.INFO: Collecting metrics for domain chriscastino.com  
+[2026-03-26 21:56:46] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"chriscastino.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:46] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"chriscastino.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:46] local.INFO: Metrics collected for domain chriscastino.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:47] local.INFO: Collecting metrics for domain davidgoliathmovie.com  
+[2026-03-26 21:56:47] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"davidgoliathmovie.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:48] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"davidgoliathmovie.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:48] local.INFO: Metrics collected for domain davidgoliathmovie.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:48] local.INFO: Collecting metrics for domain gooodfrickinchicken.com  
+[2026-03-26 21:56:48] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"gooodfrickinchicken.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:49] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gooodfrickinchicken.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:49] local.INFO: Metrics collected for domain gooodfrickinchicken.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:49] local.INFO: Collecting metrics for domain andersonpartyrental.com  
+[2026-03-26 21:56:49] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"andersonpartyrental.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:49] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"andersonpartyrental.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:49] local.INFO: Metrics collected for domain andersonpartyrental.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:49] local.INFO: Collecting metrics for domain recluse-audio.com  
+[2026-03-26 21:56:50] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"recluse-audio.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:50] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"recluse-audio.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:52] local.INFO: Metrics collected for domain recluse-audio.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:53] local.INFO: Collecting metrics for domain levapparel.com  
+[2026-03-26 21:56:54] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"levapparel.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:54] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"levapparel.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:54] local.INFO: Metrics collected for domain levapparel.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:54] local.INFO: Collecting metrics for domain comfortinnclemsonsc.com  
+[2026-03-26 21:56:54] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"comfortinnclemsonsc.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:54] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"comfortinnclemsonsc.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:54] local.INFO: Metrics collected for domain comfortinnclemsonsc.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:54] local.INFO: Collecting metrics for domain firstmile-fitness.com  
+[2026-03-26 21:56:54] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"firstmile-fitness.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"firstmile-fitness.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:55] local.INFO: Metrics collected for domain firstmile-fitness.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:55] local.INFO: Collecting metrics for domain jamieandtheguardedheart.com  
+[2026-03-26 21:56:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"jamieandtheguardedheart.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"jamieandtheguardedheart.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:55] local.INFO: Metrics collected for domain jamieandtheguardedheart.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:55] local.INFO: Collecting metrics for domain pinnacleflying.com  
+[2026-03-26 21:56:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"pinnacleflying.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:55] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"pinnacleflying.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:55] local.INFO: Metrics collected for domain pinnacleflying.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:55] local.INFO: Collecting metrics for domain logodezigners.com  
+[2026-03-26 21:56:56] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"logodezigners.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:56] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"logodezigners.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:56] local.INFO: Metrics collected for domain logodezigners.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:56] local.INFO: Collecting metrics for domain babycomfycare.com  
+[2026-03-26 21:56:56] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"babycomfycare.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"babycomfycare.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:57] local.INFO: Metrics collected for domain babycomfycare.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:57] local.INFO: Collecting metrics for domain couturebytessbridal.com  
+[2026-03-26 21:56:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"couturebytessbridal.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"couturebytessbridal.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:57] local.INFO: Metrics collected for domain couturebytessbridal.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:57] local.INFO: Collecting metrics for domain thecalebconleyfoundation.com  
+[2026-03-26 21:56:57] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"thecalebconleyfoundation.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:58] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thecalebconleyfoundation.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:58] local.INFO: Metrics collected for domain thecalebconleyfoundation.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:58] local.INFO: Collecting metrics for domain genesistreeoflife.com  
+[2026-03-26 21:56:58] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"genesistreeoflife.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:58] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"genesistreeoflife.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:58] local.INFO: Metrics collected for domain genesistreeoflife.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:58] local.INFO: Collecting metrics for domain ajebuilding.com  
+[2026-03-26 21:56:58] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"ajebuilding.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:58] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"ajebuilding.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:58] local.INFO: Metrics collected for domain ajebuilding.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:58] local.INFO: Collecting metrics for domain operationsafeharborukraine.com  
+[2026-03-26 21:56:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"operationsafeharborukraine.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"operationsafeharborukraine.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:59] local.INFO: Metrics collected for domain operationsafeharborukraine.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:59] local.INFO: Collecting metrics for domain bestexteriors.net  
+[2026-03-26 21:56:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"bestexteriors.net","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"bestexteriors.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:59] local.INFO: Metrics collected for domain bestexteriors.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:59] local.INFO: Collecting metrics for domain workerssummit.com  
+[2026-03-26 21:56:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"workerssummit.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:56:59] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"workerssummit.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:56:59] local.INFO: Metrics collected for domain workerssummit.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:56:59] local.INFO: Collecting metrics for domain barrosofit.com  
+[2026-03-26 21:57:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"barrosofit.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"barrosofit.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:00] local.INFO: Metrics collected for domain barrosofit.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:00] local.INFO: Collecting metrics for domain tribemineblog.com  
+[2026-03-26 21:57:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"tribemineblog.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"tribemineblog.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:00] local.INFO: Metrics collected for domain tribemineblog.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:00] local.INFO: Collecting metrics for domain berrycreekca.org  
+[2026-03-26 21:57:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"berrycreekca.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:00] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"berrycreekca.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:00] local.INFO: Metrics collected for domain berrycreekca.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:00] local.INFO: Collecting metrics for domain feleciakillings.org  
+[2026-03-26 21:57:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"feleciakillings.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"feleciakillings.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:01] local.INFO: Metrics collected for domain feleciakillings.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:01] local.INFO: Collecting metrics for domain 3dpaintdesign.com  
+[2026-03-26 21:57:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"3dpaintdesign.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"3dpaintdesign.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:01] local.INFO: Metrics collected for domain 3dpaintdesign.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:01] local.INFO: Collecting metrics for domain joinourvillage.org  
+[2026-03-26 21:57:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"joinourvillage.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:01] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"joinourvillage.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:01] local.INFO: Metrics collected for domain joinourvillage.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:02] local.INFO: Collecting metrics for domain vbeggs.com  
+[2026-03-26 21:57:02] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"vbeggs.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:02] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"vbeggs.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:02] local.INFO: Metrics collected for domain vbeggs.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:02] local.INFO: Collecting metrics for domain cleanairhealthycommunities.org  
+[2026-03-26 21:57:02] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"cleanairhealthycommunities.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:02] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"cleanairhealthycommunities.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:02] local.INFO: Metrics collected for domain cleanairhealthycommunities.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:03] local.INFO: Collecting metrics for domain thegoodwillgal.com  
+[2026-03-26 21:57:03] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"thegoodwillgal.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:03] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thegoodwillgal.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:03] local.INFO: Metrics collected for domain thegoodwillgal.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:03] local.INFO: Collecting metrics for domain baltimorenace.net  
+[2026-03-26 21:57:03] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"baltimorenace.net","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:03] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"baltimorenace.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:03] local.INFO: Metrics collected for domain baltimorenace.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:03] local.INFO: Collecting metrics for domain zepyure.com  
+[2026-03-26 21:57:04] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"zepyure.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:04] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"zepyure.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:04] local.INFO: Metrics collected for domain zepyure.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:04] local.INFO: Collecting metrics for domain stillnomore.org  
+[2026-03-26 21:57:04] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"stillnomore.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:04] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"stillnomore.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:04] local.INFO: Metrics collected for domain stillnomore.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:04] local.INFO: Collecting metrics for domain laurensandler.com  
+[2026-03-26 21:57:04] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"laurensandler.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"laurensandler.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:05] local.INFO: Metrics collected for domain laurensandler.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:05] local.INFO: Collecting metrics for domain djavisic.com  
+[2026-03-26 21:57:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"djavisic.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"djavisic.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:05] local.INFO: Metrics collected for domain djavisic.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:05] local.INFO: Collecting metrics for domain bretfranks.com  
+[2026-03-26 21:57:05] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"bretfranks.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:06] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"bretfranks.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:06] local.INFO: Metrics collected for domain bretfranks.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:06] local.INFO: Collecting metrics for domain gabrielbyrneonbroadway.com  
+[2026-03-26 21:57:06] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"gabrielbyrneonbroadway.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:06] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gabrielbyrneonbroadway.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:06] local.INFO: Metrics collected for domain gabrielbyrneonbroadway.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:06] local.INFO: Collecting metrics for domain 2221yonge.com  
+[2026-03-26 21:57:06] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"2221yonge.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:06] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"2221yonge.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:06] local.INFO: Metrics collected for domain 2221yonge.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:07] local.INFO: Collecting metrics for domain atelierallday.com  
+[2026-03-26 21:57:07] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"atelierallday.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:07] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"atelierallday.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:07] local.INFO: Metrics collected for domain atelierallday.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:07] local.INFO: Collecting metrics for domain downeasthomeblog.com  
+[2026-03-26 21:57:07] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"downeasthomeblog.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:07] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"downeasthomeblog.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:07] local.INFO: Metrics collected for domain downeasthomeblog.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:07] local.INFO: Collecting metrics for domain baddaysabroad.com  
+[2026-03-26 21:57:08] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"baddaysabroad.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:08] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"baddaysabroad.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:08] local.INFO: Metrics collected for domain baddaysabroad.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:08] local.INFO: Collecting metrics for domain frogmanfestival.com  
+[2026-03-26 21:57:08] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"frogmanfestival.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:08] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"frogmanfestival.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:08] local.INFO: Metrics collected for domain frogmanfestival.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:08] local.INFO: Collecting metrics for domain kathyklein.org  
+[2026-03-26 21:57:08] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"kathyklein.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:09] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"kathyklein.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:09] local.INFO: Metrics collected for domain kathyklein.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:09] local.INFO: Collecting metrics for domain wallysspot.com  
+[2026-03-26 21:57:09] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"wallysspot.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:09] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"wallysspot.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:09] local.INFO: Metrics collected for domain wallysspot.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:09] local.INFO: Collecting metrics for domain lupinlodgeoflosgatos.com  
+[2026-03-26 21:57:09] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"lupinlodgeoflosgatos.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:10] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"lupinlodgeoflosgatos.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:10] local.INFO: Metrics collected for domain lupinlodgeoflosgatos.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:10] local.INFO: Collecting metrics for domain adustingofsugar.com  
+[2026-03-26 21:57:10] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"adustingofsugar.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:10] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"adustingofsugar.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:10] local.INFO: Metrics collected for domain adustingofsugar.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:10] local.INFO: Collecting metrics for domain gilderbloom.org  
+[2026-03-26 21:57:10] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"gilderbloom.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:10] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"gilderbloom.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:10] local.INFO: Metrics collected for domain gilderbloom.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:10] local.INFO: Collecting metrics for domain villapennisi.com  
+[2026-03-26 21:57:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"villapennisi.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"villapennisi.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:11] local.INFO: Metrics collected for domain villapennisi.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:11] local.INFO: Collecting metrics for domain frostpopsicles.com  
+[2026-03-26 21:57:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"frostpopsicles.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"frostpopsicles.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:11] local.INFO: Metrics collected for domain frostpopsicles.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:11] local.INFO: Collecting metrics for domain spotlightonspeaking.com  
+[2026-03-26 21:57:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"spotlightonspeaking.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:11] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"spotlightonspeaking.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:11] local.INFO: Metrics collected for domain spotlightonspeaking.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:11] local.INFO: Collecting metrics for domain treasurecoastribswingsfestival.com  
+[2026-03-26 21:57:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"treasurecoastribswingsfestival.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"treasurecoastribswingsfestival.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:12] local.INFO: Metrics collected for domain treasurecoastribswingsfestival.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:12] local.INFO: Collecting metrics for domain carsonnm.org  
+[2026-03-26 21:57:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"carsonnm.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"carsonnm.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:12] local.INFO: Metrics collected for domain carsonnm.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:12] local.INFO: Collecting metrics for domain nexthomeonthecoast.com  
+[2026-03-26 21:57:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"nexthomeonthecoast.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:12] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"nexthomeonthecoast.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:12] local.INFO: Metrics collected for domain nexthomeonthecoast.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:13] local.INFO: Collecting metrics for domain australis-energy.com  
+[2026-03-26 21:57:13] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"australis-energy.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:13] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"australis-energy.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:13] local.INFO: Metrics collected for domain australis-energy.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:13] local.INFO: Collecting metrics for domain goldieslive.com  
+[2026-03-26 21:57:13] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"goldieslive.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:14] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"goldieslive.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:14] local.INFO: Metrics collected for domain goldieslive.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:14] local.INFO: Collecting metrics for domain woulfwarehouse.com  
+[2026-03-26 21:57:14] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"woulfwarehouse.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:14] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"woulfwarehouse.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:14] local.INFO: Metrics collected for domain woulfwarehouse.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:14] local.INFO: Collecting metrics for domain robertkipniss.net  
+[2026-03-26 21:57:14] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"robertkipniss.net","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:14] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"robertkipniss.net","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:14] local.INFO: Metrics collected for domain robertkipniss.net {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:14] local.INFO: Collecting metrics for domain theamistadproject.org  
+[2026-03-26 21:57:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"theamistadproject.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"theamistadproject.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:15] local.INFO: Metrics collected for domain theamistadproject.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:15] local.INFO: Collecting metrics for domain emmmow.com  
+[2026-03-26 21:57:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"emmmow.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"emmmow.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:15] local.INFO: Metrics collected for domain emmmow.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:15] local.INFO: Collecting metrics for domain theleitherco.com  
+[2026-03-26 21:57:15] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"theleitherco.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:16] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"theleitherco.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:16] local.INFO: Metrics collected for domain theleitherco.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:16] local.INFO: Collecting metrics for domain valentineperformance.com  
+[2026-03-26 21:57:16] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"valentineperformance.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:16] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"valentineperformance.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:16] local.INFO: Metrics collected for domain valentineperformance.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:16] local.INFO: Collecting metrics for domain wheatinthebarley.com  
+[2026-03-26 21:57:16] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"wheatinthebarley.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:16] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"wheatinthebarley.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:16] local.INFO: Metrics collected for domain wheatinthebarley.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:16] local.INFO: Collecting metrics for domain amazingjewishbooks.com  
+[2026-03-26 21:57:17] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"amazingjewishbooks.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:17] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"amazingjewishbooks.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:17] local.INFO: Metrics collected for domain amazingjewishbooks.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:17] local.INFO: Collecting metrics for domain loavesandfishesnewmilford.org  
+[2026-03-26 21:57:17] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"loavesandfishesnewmilford.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:17] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"loavesandfishesnewmilford.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:17] local.INFO: Metrics collected for domain loavesandfishesnewmilford.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:17] local.INFO: Collecting metrics for domain time2liveabundantly.com  
+[2026-03-26 21:57:17] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"time2liveabundantly.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:17] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"time2liveabundantly.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:17] local.INFO: Metrics collected for domain time2liveabundantly.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:17] local.INFO: Collecting metrics for domain goofballsk8boards.com  
+[2026-03-26 21:57:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"goofballsk8boards.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"goofballsk8boards.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:18] local.INFO: Metrics collected for domain goofballsk8boards.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:18] local.INFO: Collecting metrics for domain thesustaineryindy.com  
+[2026-03-26 21:57:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"thesustaineryindy.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"thesustaineryindy.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:18] local.INFO: Metrics collected for domain thesustaineryindy.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:18] local.INFO: Collecting metrics for domain poncefoundation.com  
+[2026-03-26 21:57:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"poncefoundation.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:18] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"poncefoundation.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:18] local.INFO: Metrics collected for domain poncefoundation.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:18] local.INFO: Collecting metrics for domain friendsbpl.org  
+[2026-03-26 21:57:19] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"friendsbpl.org","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:19] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"friendsbpl.org","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:19] local.INFO: Metrics collected for domain friendsbpl.org {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:19] local.INFO: Collecting metrics for domain calgarykos.com  
+[2026-03-26 21:57:19] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"calgarykos.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:19] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"calgarykos.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:19] local.INFO: Metrics collected for domain calgarykos.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:19] local.INFO: Collecting metrics for domain amishfurnishings.com  
+[2026-03-26 21:57:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"amishfurnishings.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"amishfurnishings.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:20] local.INFO: Metrics collected for domain amishfurnishings.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:20] local.INFO: Collecting metrics for domain asmoothsea.com  
+[2026-03-26 21:57:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"asmoothsea.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"asmoothsea.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:20] local.INFO: Metrics collected for domain asmoothsea.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:20] local.INFO: Collecting metrics for domain werunllc.com  
+[2026-03-26 21:57:20] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"werunllc.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:21] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"werunllc.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:21] local.INFO: Metrics collected for domain werunllc.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:21] local.INFO: Collecting metrics for domain hercandlecompany.com  
+[2026-03-26 21:57:21] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"hercandlecompany.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:21] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"hercandlecompany.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:21] local.INFO: Metrics collected for domain hercandlecompany.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:21] local.INFO: Collecting metrics for domain total-biome.com  
+[2026-03-26 21:57:21] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"total-biome.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:21] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"total-biome.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:21] local.INFO: Metrics collected for domain total-biome.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:22] local.INFO: Collecting metrics for domain tri-countylodging.com  
+[2026-03-26 21:57:22] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"tri-countylodging.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:22] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"tri-countylodging.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:22] local.INFO: Metrics collected for domain tri-countylodging.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:22] local.INFO: Collecting metrics for domain denfeldalumni.com  
+[2026-03-26 21:57:22] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"denfeldalumni.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:22] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"denfeldalumni.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:22] local.INFO: Metrics collected for domain denfeldalumni.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:22] local.INFO: Collecting metrics for domain oh-eco.com  
+[2026-03-26 21:57:23] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"oh-eco.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:23] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"oh-eco.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:23] local.INFO: Metrics collected for domain oh-eco.com {"dr":null,"traffic":null,"backlinks":0} 
+[2026-03-26 21:57:23] local.INFO: Collecting metrics for domain local-moving-company.com  
+[2026-03-26 21:57:23] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/metrics","params":{"target":"local-moving-company.com","mode":"subdomains","date":"2026-03-26","select":["domain_rating","url_rating","backlinks","referring_domains","traffic","traffic_value","organic_keywords","organic_keywords_1_3","organic_keywords_1_10","impressions","ahrefs_rank"]},"status":403,"body":"{
+  \"error\": \"API units limit reached. Expected usage: 50, API units left: 0.\"
+}"} 
+[2026-03-26 21:57:23] local.ERROR: Ahrefs API error {"endpoint":"/site-explorer/all-backlinks","params":{"target":"local-moving-company.com","mode":"subdomains","limit":1000,"select":["is_dofollow","domain_rating_source","url_rating_source"]},"status":400,"body":"{ \"error\": \"missing argument select\" }"} 
+[2026-03-26 21:57:23] local.INFO: Metrics collected for domain local-moving-company.com {"dr":null,"traffic":null,"backlinks":0} 
