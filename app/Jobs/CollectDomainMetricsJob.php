@@ -6,6 +6,8 @@ use App\Domain\Seo\Domain;
 use App\Domain\Seo\DomainMetric;
 use App\Services\AhrefsService;
 use Illuminate\Bus\Batch;
+use Illuminate\Bus\Batchable;
+use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Bus\Dispatchable;
 use Illuminate\Queue\InteractsWithQueue;
@@ -15,20 +17,17 @@ use Illuminate\Support\Facades\Log;
 
 class CollectDomainMetricsJob implements ShouldQueue
 {
-    use Dispatchable, InteractsWithQueue, SerializesModels;
+    use Batchable, Dispatchable, InteractsWithQueue, Queueable, SerializesModels;
 
     public int $tries = 3;
     public int $timeout = 120;
     public int $uniqueFor = 3600; // Не запускать дубликат в течение часа
 
-    /**
-     * Название очереди для SEO-мониторинга
-     */
-    public string $queue = 'seo-metrics';
-
     public function __construct(
         public int $domainId,
-    ) {}
+    ) {
+        $this->onQueue('seo-metrics');
+    }
 
     public function handle(AhrefsService $ahrefs): void
     {
@@ -66,27 +65,31 @@ class CollectDomainMetricsJob implements ShouldQueue
                     ->orderByDesc('metric_date')
                     ->first();
 
-                // 3. Создаём новую метрику
-                $metric = DomainMetric::create([
-                    'domain_id' => $domain->id,
-                    'dr' => $ahrefsMetrics['dr'] ?? null,
-                    'ur' => $ahrefsMetrics['ur'] ?? null,
-                    'backlinks_count' => $ahrefsMetrics['backlinks_count'] ?? $ahrefsLinks['total_links'] ?? null,
-                    'referring_domains' => $ahrefsMetrics['referring_domains'] ?? null,
-                    'traffic' => $ahrefsMetrics['traffic'] ?? null,
-                    'traffic_value' => $ahrefsMetrics['traffic_value'] ?? null,
-                    'organic_keywords' => $ahrefsMetrics['organic_keywords'] ?? null,
-                    'organic_keywords_top3' => $ahrefsMetrics['organic_keywords_top3'] ?? null,
-                    'organic_keywords_top10' => $ahrefsMetrics['organic_keywords_top10'] ?? null,
-                    'do_follow_links' => $ahrefsLinks['do_follow_links'] ?? null,
-                    'no_follow_links' => $ahrefsLinks['no_follow_links'] ?? null,
-                    'toxic_links' => $ahrefsLinks['toxic_links'] ?? null,
-                    'good_links' => $ahrefsLinks['good_links'] ?? null,
-                    'impressions' => $ahrefsMetrics['impressions'] ?? null,
-                    'ahrefs_rank' => $ahrefsMetrics['ahrefs_rank'] ?? null,
-                    'source' => 'ahrefs',
-                    'metric_date' => today()->toDateString(),
-                ]);
+                // 3. Создаём или обновляем метрику за текущую дату
+                $metric = DomainMetric::updateOrCreate(
+                    [
+                        'domain_id' => $domain->id,
+                        'source' => 'ahrefs',
+                        'metric_date' => today()->toDateString(),
+                    ],
+                    [
+                        'dr' => $ahrefsMetrics['dr'] ?? null,
+                        'ur' => $ahrefsMetrics['ur'] ?? null,
+                        'backlinks_count' => $ahrefsMetrics['backlinks_count'] ?? $ahrefsLinks['total_links'] ?? null,
+                        'referring_domains' => $ahrefsMetrics['referring_domains'] ?? null,
+                        'traffic' => $ahrefsMetrics['traffic'] ?? null,
+                        'traffic_value' => $ahrefsMetrics['traffic_value'] ?? null,
+                        'organic_keywords' => $ahrefsMetrics['organic_keywords'] ?? null,
+                        'organic_keywords_top3' => $ahrefsMetrics['organic_keywords_top3'] ?? null,
+                        'organic_keywords_top10' => $ahrefsMetrics['organic_keywords_top10'] ?? null,
+                        'do_follow_links' => $ahrefsLinks['do_follow_links'] ?? 0,
+                        'no_follow_links' => $ahrefsLinks['no_follow_links'] ?? 0,
+                        'toxic_links' => $ahrefsLinks['toxic_links'] ?? 0,
+                        'good_links' => $ahrefsLinks['good_links'] ?? 0,
+                        'impressions' => $ahrefsMetrics['impressions'] ?? null,
+                        'ahrefs_rank' => $ahrefsMetrics['ahrefs_rank'] ?? null,
+                    ]
+                );
 
                 // 4. Вычисляем дельты
                 $metric->calculateDeltas($previousMetric);

@@ -10,6 +10,7 @@ class AhrefsService
     private string $apiKey;
     private string $baseUrl = 'https://api.ahrefs.com/v3';
     private int $rateLimit; // запросов в секунду
+    private bool $sslVerification = true;
     private ?int $lastRequestTime = null;
 
     public function __construct()
@@ -312,11 +313,12 @@ class AhrefsService
      */
     private function formatTarget(string $domain): string
     {
-        // Убираем протокол и путь
+        // Убираем протокол, путь и пробелы
+        $domain = trim($domain);
         $domain = preg_replace('/^https?:\/\//', '', $domain);
         $domain = preg_replace('/\/.*/', '', $domain);
 
-        // Добавляем протокол если отсутствует
-        return 'https://' . $domain;
+        // Ahrefs Site Explorer ожидает домен/хост, а не полный URL
+        return $domain;
     }
 }

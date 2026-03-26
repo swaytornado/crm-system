@@ -3,13 +3,13 @@ import {
   useDomains,
   useCreateDomain,
   useDeleteDomain,
-  useCollectAhrefsData,
   useCollectAllDomains,
   useDomainStats,
   useImportDomains,
   useClearDomains
 } from '../api'
-import type {Domain, DomainStatus} from '../types'
+import { useCollectDomainMetrics } from '../api/useDomains'
+import type {Domain, DomainStatus, CreateDomainData} from '../types'
 import {Button} from '@/components/ui/Button'
 import {Input} from '@/components/ui/Input'
 import {Badge} from '@/components/ui/Badge'
@@ -39,7 +39,10 @@ export function DomainList() {
 
   const [isCreateModalOpen, setIsCreateModalOpen] = useState(false)
   const [isImportModalOpen, setIsImportModalOpen] = useState(false)
-  const [newDomain, setNewDomain] = useState({name: '', status: 'active' as const})
+  const [newDomain, setNewDomain] = useState<Pick<CreateDomainData, 'name' | 'status'>>({
+    name: '',
+    status: 'active',
+  })
   const [importText, setImportText] = useState('')
   const [importStatus, setImportStatus] = useState('dropped' as const)
   const [importMonitor, setImportMonitor] = useState(true)
@@ -49,16 +52,22 @@ export function DomainList() {
   const {data: stats} = useDomainStats()
   const createDomain = useCreateDomain()
   const deleteDomain = useDeleteDomain()
-  const collectAhrefsData = useCollectAhrefsData()
+  const collectDomainMetrics = useCollectDomainMetrics()
   const collectAll = useCollectAllDomains()
   const importDomains = useImportDomains()
   const clearDomains = useClearDomains()
 
   // Локальная обработка данных: фильтрация, сортировка, пагинация
   const processedData = useMemo(() => {
-    if (!data?.data) return []
+    const rawDomains = Array.isArray((data as any)?.data)
+      ? (data as any).data
+      : Array.isArray((data as any)?.data?.data)
+        ? (data as any).data.data
+        : []
 
-    let items = [...data.data]
+    if (!rawDomains.length) return []
+
+    let items = [...rawDomains]
 
     // Фильтрация по поиску
     if (uiFilters.search) {
@@ -139,18 +148,18 @@ export function DomainList() {
       clearDomains.mutate(importStatus, {
         onSuccess: () => {
           alert('Все домены удалены')
-          refetch()
+          void refetch()
         },
       })
     }
   }
 
   const handleCreate = () => {
-    createDomain.mutate(newDomain, {
+    createDomain.mutate(newDomain as CreateDomainData, {
       onSuccess: () => {
         setIsCreateModalOpen(false)
         setNewDomain({name: '', status: 'active'})
-        refetch()
+        void refetch()
       },
     })
   }
@@ -158,13 +167,13 @@ export function DomainList() {
   const handleDelete = (id: number) => {
     if (confirm('Удалить домен?')) {
       deleteDomain.mutate(id, {
-        onSuccess: () => refetch(),
+            onSuccess: () => void refetch(),
       })
     }
   }
 
   const handleCollect = (id: number) => {
-    collectAhrefsData.mutate(id, {
+    collectDomainMetrics.mutate(id, {
       onSuccess: () => alert('Сбор данных Ahrefs запущен'),
     })
   }
@@ -195,7 +204,7 @@ export function DomainList() {
         }
         setIsImportModalOpen(false)
         setImportText('')
-        refetch()
+        void refetch()
       },
     })
   }
@@ -214,6 +223,8 @@ export function DomainList() {
       </Badge>
     )
   }
+
+  const statsData = (stats as any)?.data ?? stats
 
   const renderDelta = (value: number | null | undefined) => {
     if (value === null || value === undefined) return '-'
@@ -278,12 +289,12 @@ export function DomainList() {
           <h1 className="text-2xl font-bold">SEO Мониторинг</h1>
           {stats && (
             <p className="text-sm text-gray-600 mt-1">
-              Всего: {stats.total} | Активных: {stats.active} | На мониторинге: {stats.monitoring}
-              {stats.expiring_soon > 0 && (
+              Всего: {statsData?.total} | Активных: {statsData?.active} | На мониторинге: {statsData?.monitoring}
+              {(statsData?.expiring_soon ?? 0) > 0 && (
                 <>
                   {' | '}
                   <span className="text-red-600">
-                    Истекают: {stats.expiring_soon}
+                    Истекают: {statsData?.expiring_soon}
                   </span>
                 </>
               )}

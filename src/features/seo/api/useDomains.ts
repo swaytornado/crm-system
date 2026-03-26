@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { apiClient } from '@/services/api-client'
-import type { Domain, DomainFilters, DomainsResponse, CreateDomainData, DomainStatsResponse } from '../types'
+import type { Domain, DomainFilters, DomainsResponse, CreateDomainData, DomainStatsResponse, DomainMetric } from '../types'
 
 // Query keys factory
 export const domainKeys = {
@@ -26,8 +26,7 @@ export function useDomain(id: number) {
   return useQuery({
     queryKey: domainKeys.detail(id),
     queryFn: async () => {
-      const response = await apiClient.get<{ data: Domain }>(`/domains/${id}`)
-      return response.data
+      return await apiClient.get<{ data: Domain }>(`/domains/${id}`)
     },
     enabled: !!id,
   })
@@ -37,8 +36,7 @@ export function useDomainMetrics(id: number) {
   return useQuery({
     queryKey: domainKeys.metrics(id),
     queryFn: async () => {
-      const response = await apiClient.get<{ data: DomainMetric }>(`/domains/${id}/metrics`)
-      return response.data
+      return await apiClient.get<{ data: DomainMetric }>(`/domains/${id}/metrics`)
     },
     enabled: !!id,
   })
@@ -48,8 +46,7 @@ export function useDomainHistory(id: number) {
   return useQuery({
     queryKey: domainKeys.history(id),
     queryFn: async () => {
-      const response = await apiClient.get<{ data: DomainMetric[] }>(`/domains/${id}/history`)
-      return response.data
+      return await apiClient.get<{ data: DomainMetric[] }>(`/domains/${id}/history`)
     },
     enabled: !!id,
   })
@@ -59,8 +56,7 @@ export function useDomainStats() {
   return useQuery({
     queryKey: domainKeys.stats(),
     queryFn: async () => {
-      const response = await apiClient.get<DomainStatsResponse>('/domains/stats')
-      return response.data
+      return await apiClient.get<DomainStatsResponse>('/domains/stats')
     },
     staleTime: 300_000, // 5 minutes
   })
@@ -71,8 +67,7 @@ export function useCreateDomain() {
 
   return useMutation({
     mutationFn: async (payload: CreateDomainData) => {
-      const response = await apiClient.post<{ data: Domain }>('/domains', payload)
-      return response.data
+      return await apiClient.post<{ data: Domain }>('/domains', payload)
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: domainKeys.all() })
@@ -85,8 +80,7 @@ export function useUpdateDomain(id: number) {
 
   return useMutation({
     mutationFn: async (payload: Partial<CreateDomainData>) => {
-      const response = await apiClient.patch<{ data: Domain }>(`/domains/${id}`, payload)
-      return response.data
+      return await apiClient.patch<{ data: Domain }>(`/domains/${id}`, payload)
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: domainKeys.all() })
@@ -151,20 +145,20 @@ export function useImportDomains() {
       console.log('Import payload:', { domains: payload.domains, status: payload.status, monitor_enabled: payload.monitor_enabled })
 
       try {
-        const response = await apiClient.post<{ created?: number; restored?: number; skipped?: number; errors?: Array<{ domain: string; error: string }> }>('/domains/import', {
+        const response: { created?: number; restored?: number; skipped?: number; errors?: Array<{ domain: string; error: string }> } = await apiClient.post('/domains/import', {
           domains: payload.domains,
           status: payload.status,
           monitor_enabled: payload.monitor_enabled
         })
         console.log('Import response:', response)
-        if (response.data.errors && response.data.errors.length > 0) {
-          console.log('Import errors:', response.data.errors)
+        if (response.errors && response.errors.length > 0) {
+          console.log('Import errors:', response.errors)
           // Log each error's domain and message
-          response.data.errors.forEach((err) => {
+          response.errors.forEach((err: { domain: string; error: string }) => {
             console.log(`Domain: ${err.domain}, Error: ${err.error}`)
           })
         }
-        return response.data
+        return response
       } catch (error: any) {
         console.log('Import request failed:', error)
         throw error
@@ -183,8 +177,7 @@ export function useClearDomains() {
   return useMutation({
     mutationFn: async (status?: string) => {
       const params = status ? { status } : {}
-      const response = await apiClient.post('/domains/clear', params)
-      return response.data
+      return await apiClient.post('/domains/clear', params)
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: domainKeys.all() })
